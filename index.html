@@ -1,0 +1,1553 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2027 瑞・法・西 跨世代家庭旅遊手冊 (3/27–4/10)</title>
+  <meta name="description" content="15天14夜｜瑞士雪山雙湖 ➔ 巴黎＆波爾多酒莊 ➔ 西班牙巴斯克與馬德里皇城｜每日行程、住宿Google評價與美食手冊" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="🏔️🗼🍷 2027 瑞・法・西 跨世代家庭旅遊手冊" />
+  <meta property="og:description" content="2027/03/27–04/10 (15天14夜)｜點擊翻閱 17 頁互動旅遊小書：每日路線圖、住宿 Google Maps 評價、必吃餐廳與孝親提醒" />
+  <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Matterhorn_from_Domh%C3%BCtte_-_2.jpg/960px-Matterhorn_from_Domh%C3%BCtte_-_2.jpg" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="瑞法西旅遊手冊" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Montserrat:ital,wght@0,700;0,800;1,700;1,800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    /* Chunky rounded display feel matching Canva handbook */
+    .display-title {
+      font-family: "Fredoka", ui-rounded, "SF Pro Rounded", "Arial Rounded MT Bold", "Noto Sans TC", sans-serif;
+      font-weight: 900;
+      letter-spacing: 0.03em;
+      line-height: 1.08;
+    }
+
+    .hollow-stroke {
+      font-family: ui-rounded, "Arial Rounded MT Bold", sans-serif;
+      font-weight: 900;
+      color: transparent;
+      -webkit-text-stroke: 1.6px #ffffff;
+      line-height: 1.08;
+      letter-spacing: 0.03em;
+      filter: drop-shadow(0 2px 4px rgba(0,0,0,0.35));
+    }
+
+    /* Slide container modes: Fit 9:16 poster vs Wide Large-Print Mode */
+    .handbook-stage {
+      width: 100%;
+      max-width: 470px;
+      min-height: 810px;
+      margin: 0 auto;
+      border-radius: 14px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.32);
+      transition: max-width 0.25s ease, background-color 0.3s ease;
+    }
+
+    body.wide-mode .handbook-stage {
+      max-width: 760px;
+      font-size: 16.5px;
+    }
+
+    @keyframes dashFlow {
+      to { stroke-dashoffset: -18; }
+    }
+    .anim-dash {
+      animation: dashFlow 1.4s linear infinite;
+    }
+
+    @keyframes fadeSlide {
+      from { opacity: 0.55; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .page-enter {
+      animation: fadeSlide 0.22s ease-out;
+    }
+  </style>
+</head>
+<body class="bg-[#18191b] text-[#1c1917] antialiased m-0 p-0 select-none sm:select-auto">
+  <!-- Top Floating Control Bar (Canva Presenter Style) -->
+  <div class="sticky top-0 z-40 bg-[#18191b]/95 backdrop-blur border-b border-white/10 px-3 py-2 flex flex-wrap items-center justify-between gap-2 text-white text-xs">
+    <div class="flex items-center gap-2">
+      <button onclick="goToPage(1)" class="px-2.5 py-1 rounded-full bg-white/10 hover:bg-white/20 font-bold transition">
+        🏠 封面
+      </button>
+      <button onclick="goToPage(2)" class="px-2.5 py-1 rounded-full bg-white/10 hover:bg-white/20 font-bold transition">
+        🗺️ 全覽地圖目錄
+      </button>
+      <button onclick="toggleAppendix()" class="px-2.5 py-1 rounded-full bg-amber-500/20 text-amber-200 border border-amber-400/30 hover:bg-amber-500/30 font-bold transition">
+        📋 預算＆自煮清單
+      </button>
+    </div>
+
+    <div class="flex items-center gap-1.5">
+      <button id="btnZoomMode" onclick="toggleWideMode()" class="px-2.5 py-1 rounded-full bg-white/10 hover:bg-white/20 font-bold transition">
+        🔍 放大寬版閱讀
+      </button>
+      <button id="btnShareLink" onclick="shareHandbook()" class="px-2.5 py-1 rounded-full bg-emerald-500/25 text-emerald-200 border border-emerald-400/30 hover:bg-emerald-500/35 font-bold transition">
+        📤 分享連結
+      </button>
+      <a href="https://docs.google.com/spreadsheets/d/1EU5-lXJjy_wJauWTWzs-rp653FbCpSH0z1_jnn3XivY/edit" target="_blank" rel="noopener" class="px-2.5 py-1 rounded-full bg-white/15 hover:bg-white/25 font-bold transition">
+        雲端原表 ↗
+      </a>
+    </div>
+  </div>
+
+  <!-- Main Stage Wrapper with Side Prev/Next Arrows -->
+  <div class="relative py-3 sm:py-5 px-2 sm:px-10 min-h-[calc(100vh-92px)] flex items-center justify-center">
+    <!-- Left Floating Arrow -->
+    <button onclick="stepPage(-1)" title="上一頁 (←)" class="hidden sm:flex fixed left-2.5 top-1/2 -translate-y-1/2 z-30 w-9 h-9 rounded-full bg-white/12 hover:bg-white/25 text-white items-center justify-center text-lg font-bold transition">
+      ‹
+    </button>
+
+    <!-- THE 9:16 CANVA HANDBOOK PAGE -->
+    <main id="handbookPage" class="handbook-stage overflow-hidden relative"></main>
+
+    <!-- Right Floating Arrow -->
+    <button onclick="stepPage(1)" title="下一頁 (→)" class="hidden sm:flex fixed right-2.5 top-1/2 -translate-y-1/2 z-30 w-9 h-9 rounded-full bg-white/12 hover:bg-white/25 text-white items-center justify-center text-lg font-bold transition">
+      ›
+    </button>
+  </div>
+
+  <!-- Bottom 17-Segment Canva Progress Bar & Page Counter -->
+  <footer class="sticky bottom-0 z-40 bg-[#18191b]/95 backdrop-blur border-t border-white/10 px-3 py-2 text-white">
+    <div id="segBar" class="max-w-xl mx-auto grid grid-cols-17 gap-1 mb-1.5" style="display:grid;grid-template-columns:repeat(17,minmax(0,1fr));"></div>
+    <div class="max-w-xl mx-auto flex items-center justify-between text-xs">
+      <div class="flex items-center gap-2">
+        <button onclick="stepPage(-1)" class="px-2.5 py-1 rounded bg-white/10 hover:bg-white/20 font-bold">❮</button>
+        <span id="pageCounter" class="font-mono font-bold px-2 py-0.5 rounded bg-white/10">1 / 17</span>
+        <button onclick="stepPage(1)" class="px-2.5 py-1 rounded bg-white/10 hover:bg-white/20 font-bold">❯</button>
+      </div>
+      <div id="pageQuickLabel" class="text-[11px] text-white/75 font-semibold truncate max-w-[200px] sm:max-w-xs"></div>
+      <select id="pageJumpSelect" onchange="goToPage(parseInt(this.value,10))" class="bg-[#27292d] text-white text-xs rounded px-2 py-1 border border-white/15 outline-none"></select>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Sightseeing & Food Photos -->
+  <div id="imgLightbox" class="hidden fixed inset-0 z-50 bg-black/85 p-4 flex items-center justify-center" onclick="closeLb()">
+    <div class="bg-[#F6F4F3] text-[#31241E] rounded-2xl max-w-lg w-full p-3.5 space-y-2.5 shadow-2xl" onclick="event.stopPropagation()">
+      <div class="flex items-center justify-between">
+        <span id="lbTitle" class="text-xs sm:text-sm font-bold"></span>
+        <button onclick="closeLb()" class="px-2 py-0.5 rounded bg-[#D1C8C1] text-white text-xs font-bold">✕</button>
+      </div>
+      <img id="lbPhoto" src="" alt="" class="w-full max-h-[65vh] object-contain rounded-xl bg-black/5" />
+    </div>
+  </div>
+
+  <!-- Appendix Modal: Transport Budget & Chef 修 Grocery Checklist -->
+  <div id="appendixModal" class="hidden fixed inset-0 z-50 bg-black/80 p-3 sm:p-6 overflow-y-auto" onclick="toggleAppendix()">
+    <div class="bg-[#F6F4F3] text-[#31241E] rounded-2xl max-w-2xl mx-auto p-4 sm:p-6 space-y-4 shadow-2xl my-4" onclick="event.stopPropagation()">
+      <div class="flex items-center justify-between border-b border-[#31241E]/20 pb-2.5">
+        <h3 class="display-title text-lg">📋 交通預算明細 ＆ 修主廚自煮採買清單</h3>
+        <button onclick="toggleAppendix()" class="px-3 py-1 rounded-full bg-[#31241E] text-white text-xs font-bold">關閉 ✕</button>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+        <div class="bg-white rounded-xl p-3.5 border border-[#D1C8C1]">
+          <div class="font-bold text-[#7A6E65]">鐵道＆船票總計（6歲 Rachel 家庭卡 0 元）</div>
+          <div class="text-xl font-black text-[#31241E] mt-0.5">CHF 3,878 <span class="text-xs font-bold text-[#C93B2B]">(人均約 NT$25,853)</span></div>
+          <ul class="mt-2 space-y-1 text-[#4A423C]">
+            <li>• 半價卡 150×6=900 CHF ｜ MXP➔琉森 180 ｜ ZRH➔琉森 32</li>
+            <li>• 琉森➔策馬特 360 ｜ Gornergrat 408 ｜ 策馬特➔因特拉肯 288</li>
+            <li>• 格林德瓦+少女峰 840 ｜ 圖恩湖船 252 ｜ 往巴塞爾 228</li>
+            <li class="text-[#16A34A] font-bold">• 巴塞爾➔巴黎 390 (買好了) ｜ 巴黎➔波爾多 148 (買好了)</li>
+            <li>• 波爾多➔昂代伊 98 CHF ｜ 4/8–4/9 西班牙舒適租車自駕</li>
+          </ul>
+        </div>
+        <div class="bg-white rounded-xl p-3.5 border border-[#D1C8C1]">
+          <div class="font-bold text-[#7A6E65]">🇨🇭 Coop 超市德文買菜＆台灣乾貨小抄</div>
+          <ul class="mt-2 space-y-1 text-[#4A423C]">
+            <li>• <b>Pouletschenkel</b>：新鮮雞腿（煮香菇雞湯、麻油雞鍋）</li>
+            <li>• <b>Rumpsteak / Entrecôte</b>：瑞士草飼牛排（約10 CHF 超嫩）</li>
+            <li>• <b>Spitzkohl</b>：尖頭高麗菜（脆甜最像台灣高山高麗菜）</li>
+            <li>• <b>Rundkornreis</b>：瑞士圓米（口感Q軟像台灣白米）</li>
+            <li class="text-[#C93B2B] font-bold">• ⚠️ 台灣可帶乾香菇、油蔥酥、咖哩塊、沙茶醬；嚴禁任何肉製品！</li>
+          </ul>
+        </div>
+      </div>
+      <div class="bg-[#E8C68E]/35 rounded-xl p-3 text-xs text-[#31241E] space-y-1">
+        <div class="font-bold">🔔 三大免費取消截止日提醒：</div>
+        <div>1️⃣ <b>3/14 前</b>：策馬特 Hotel Bahnhof (3間雙人) ＆ 因特拉肯 The Golf Apartments ｜ 2️⃣ <b>3/26 前</b>：原伯恩備案 NH Bern ｜ 3️⃣ <b>4/3 前</b>：布爾戈斯 Airbnb 四人公寓</div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // ==================== MORANDI CHAPTER THEMES ====================
+    const THEMES = {
+      cream: {
+        bg: "#F6F4F3", titleMain: "#31241E", titleSub: "#7A6E65", line: "#31241E",
+        pillBg: "#D1C8C1", pillTxt: "#FFFFFF", dateMain: "#7A6E65", dateWk: "#ACA198",
+        linkTxt: "#7A6E65", hotelCard: "#96897B", foodCard: "#96897B", foodCardDark: true
+      },
+      glacier: {
+        bg: "#9EC5D2", titleMain: "#FFFFFF", titleSub: "#6A909D", line: "#52737E",
+        pillBg: "#F6F4F3", pillTxt: "#7A6E65", dateMain: "#5E6E74", dateWk: "#FFFFFF",
+        linkTxt: "#4E6066", hotelCard: "#E8C68E", foodCard: "#FFFFFF", foodCardDark: false
+      },
+      sage: {
+        bg: "#C5C6A6", titleMain: "#FFFFFF", titleSub: "#8B8D70", line: "#6E7058",
+        pillBg: "#F6F4F3", pillTxt: "#7A6E65", dateMain: "#6E7058", dateWk: "#FFFFFF",
+        linkTxt: "#5F614B", hotelCard: "#E8C68E", foodCard: "#FFFFFF", foodCardDark: false
+      },
+      slate: {
+        bg: "#8B9BB8", titleMain: "#FFFFFF", titleSub: "#C5D0E4", line: "#55647E",
+        pillBg: "#F6F4F3", pillTxt: "#7A6E65", dateMain: "#49566E", dateWk: "#FFFFFF",
+        linkTxt: "#F6F4F3", hotelCard: "#96897B", foodCard: "#FFFFFF", foodCardDark: false
+      },
+      greige: {
+        bg: "#D1C8C1", titleMain: "#31241E", titleSub: "#7A6E65", line: "#31241E",
+        pillBg: "#F6F4F3", pillTxt: "#7A6E65", dateMain: "#7A6E65", dateWk: "#FFFFFF",
+        linkTxt: "#5C5149", hotelCard: "#96897B", foodCard: "#FFFFFF", foodCardDark: false
+      },
+      terracotta: {
+        bg: "#D6A591", titleMain: "#FFFFFF", titleSub: "#9B6D5B", line: "#7D5444",
+        pillBg: "#F6F4F3", pillTxt: "#7A6E65", dateMain: "#754E3F", dateWk: "#FFFFFF",
+        linkTxt: "#5E3D30", hotelCard: "#E8C68E", foodCard: "#FFFFFF", foodCardDark: false
+      }
+    };
+
+    // ==================== GEOGRAPHIC MAP CITIES (600x500 SPACE) ====================
+    const MAP_PINS = {
+      mxp: { label: "米蘭MXP", x: 518, y: 228 },
+      zrh: { label: "蘇黎世", x: 512, y: 145 },
+      luzern: { label: "琉森", x: 498, y: 166 },
+      zermatt: { label: "策馬特", x: 482, y: 215 },
+      interlaken: { label: "因特拉肯", x: 465, y: 182 },
+      jungfrau: { label: "少女峰", x: 486, y: 192 },
+      basel: { label: "巴塞爾", x: 462, y: 142 },
+      paris: { label: "巴黎", x: 308, y: 88 },
+      bordeaux: { label: "波爾多", x: 212, y: 256 },
+      stemilion: { label: "聖愛美濃", x: 246, y: 248 },
+      sanseb: { label: "聖塞巴斯提安", x: 174, y: 318 },
+      bilbao: { label: "龍石島/畢爾包", x: 132, y: 324 },
+      burgos: { label: "布爾戈斯", x: 118, y: 368 },
+      segovia: { label: "塞哥維亞", x: 102, y: 416 },
+      madrid: { label: "馬德里", x: 118, y: 452 }
+    };
+
+    // ==================== ALL 15 DAILY HANDBOOK PAGES (P.3 – P.17) ====================
+    const DAY_PAGES = [
+      // P.3 — DAY 1 (3/27)
+      {
+        page: 3, theme: "cream",
+        dayLine: "DAY 1", cityLine: "LUZERN 琉森",
+        dateMonth: "Mar 27", dateWk: "Saturday",
+        mapBox: "395 122 175 128", activePin: "luzern", fromPin: "mxp", transitIcon: "✈️",
+        items: [
+          { t: "07:00", tc: "red", title: "台灣隊抵米蘭 MXP ➔ 琉森", dur: "3hr 30min (TILO S50+SBB)", note: "經 Mendrisio / Lugano 北上穿過阿爾卑斯山" },
+          { t: "08:20", tc: "red", title: "美國隊抵蘇黎世 ZRH ➔ 琉森", dur: "1hr 10min (SBB直達)", note: "Rachel 6歲領免費 Swiss Family Card 0元搭車" },
+          { t: "12:00", tc: "amber", title: "琉森火車站大團圓 & 寄放行李", dur: "3min walk 平路直達旅館", note: "" },
+          { t: "14:00-\n17:30", tc: "", title: "卡貝爾木橋・垂死獅子像・湖畔老城", dur: "全平坦慢遊調時差", note: "不想走微坡可搭1號公車4分鐘至獅子像", linkTxt: "(路線導航)", linkUrl: "https://www.google.com/maps/dir/?api=1&origin=Luzern+Bahnhof&destination=Lion+Monument,Lucerne&waypoints=Kapellbrucke,Luzern&travelmode=walking" },
+          { t: "18:00", tc: "", title: "羅伊斯河畔瑞士風味歡迎晚餐", dur: "", note: "首日調時差提早吃飽回飯店休息" }
+        ],
+        spotPhotos: [
+          { shape: "circle", url: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Kapellbr%C3%BCcke_Luzern.jpg/640px-Kapellbr%C3%BCcke_Luzern.jpg", label: "卡貝爾木橋", theme: "bridge" },
+          { shape: "circle", url: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Luzern_L%C3%B6wendenkmal.jpg/640px-Luzern_L%C3%B6wendenkmal.jpg", label: "垂死獅子像", theme: "lion" }
+        ],
+        hotel: {
+          name: "Hotel Alpina Luzern (或 Quality)",
+          statusBadge: "🔍 候選 (車站步行2分)",
+          checkIn: "2027/03/27 (六)", checkOut: "2027/03/28 (日)",
+          priceNote: "雙人×2 NT$8,167 / 三人 NT$7,000",
+          rating: "4.3 ★ (琉森中央車站旁平路)",
+          gmaps: "https://www.google.com/maps/search/?api=1&query=Hotel+Alpina+Luzern",
+          bookUrl: "https://www.google.com/maps/search/?api=1&query=Hotel+Alpina+Luzern",
+          amenities: { breakfast: false, lift: true, kitchen: false, laundry: false }
+        },
+        foods: [
+          {
+            name: "Rathaus Brauerei Luzern",
+            gmaps: "https://www.google.com/maps/search/?api=1&query=Rathaus+Brauerei+Luzern",
+            sub: "黃金薯餅 Rösti & 奶油小牛肉",
+            big: "羅伊斯河畔拱廊餐廳",
+            url: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/R%C3%B6sti_mit_Spiegelei.jpg/640px-R%C3%B6sti_mit_Spiegelei.jpg",
+            theme: "food"
+          }
+        ]
+      },
+
+      // P.4 — DAY 2 (3/28)
+      {
+        page: 4, theme: "glacier",
+        dayLine: "DAY 2", cityLine: "ZERMATT 策馬特",
+        dateMonth: "Mar 28", dateWk: "Sunday",
+        mapBox: "390 148 165 95", activePin: "zermatt", fromPin: "luzern", transitIcon: "🚆",
+        items: [
+          { t: "09:00-\n12:17", tc: "amber", title: "琉森 ➔ 策馬特 (Bern/Visp轉2次)", dur: "3hr 17min (半價卡60 CHF)", note: "參考班次 08:00 / 09:00 / 10:00", linkTxt: "(SBB時刻)", linkUrl: "https://www.sbb.ch/en" },
+          { t: "12:30", tc: "", title: "Hotel Bahnhof 放行李 & 午餐", dur: "1min walk 車站正對面！", note: "完全免在雪地推行李爬坡" },
+          { t: "14:30-\n17:00", tc: "", title: "班霍夫無車大街・蘑菇屋・觀景橋", dur: "平緩散步拍馬特洪峰", note: "回程於車站對面 Coop 超市買雞腿與蔬菜" },
+          { t: "18:00", tc: "", title: "👨‍🍳 修煮豐盛晚餐 (大廚房開伙)", dur: "", note: "熱湯消除長輩搭車寒意又不脹氣！" }
+        ],
+        spotPhotos: [
+          { shape: "rect", url: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Zermatt_view.jpg/640px-Zermatt_view.jpg", label: "策馬特木屋山城", theme: "town" },
+          { shape: "rect", url: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Matterhorn_from_Domh%C3%BCtte_-_2.jpg/640px-Matterhorn_from_Domh%C3%BCtte_-_2.jpg", label: "教堂橋賞馬特洪峰", theme: "alps" }
+        ],
+        hotel: {
+          name: "Hotel Bahnhof Zermatt",
+          statusBadge: "⏳ 已訂3間雙人 (3/14前可取消)",
+          checkIn: "2027/03/28 (日)", checkOut: "2027/03/30 (二) 連住2晚",
+          priceNote: "NT$8,200 / 晚 (無電梯・共用衛浴)",
+          rating: "4.5 ★ (火車站正對面 50 公尺)",
+          gmaps: "https://www.google.com/maps/search/?api=1&query=Hotel+Bahnhof+Zermatt",
+          bookUrl: "https://www.agoda.com/zh-tw/hotel-bahnhof/hotel/zermatt-ch.html",
+          amenities: { breakfast: false, lift: false, kitchen: true, laundry: true }
+        },
+        foods: [
+          {
+            name: "修主廚大廚房 × Coop Zermatt",
+            gmaps: "https://www.google.com/maps/search/?api=1&query=Coop+Supermarkt+Zermatt",
+            sub: "台灣乾香菇＋瑞士生鮮雞腿",
+            big: "香菇雞湯麵線 / 咖哩飯",
+            url: "",
+            theme: "soup"
+          },
+          {
+            name: "Bäckerei Fuchs Zermatt",
+            gmaps: "https://www.google.com/maps/search/?api=1&query=Backerei+Fuchs+Zermatt",
+            sub: "現烤鹹派 & 馬特洪峰巧克力",
+            big: "小鎮百年烘焙簡餐",
+            url: "",
+            theme: "sweet"
+          }
+        ]
+      },
+
+      // P.5 — DAY 3 (3/29)
+      {
+        page: 5, theme: "glacier",
+        dayLine: "DAY 3", cityLine: "GORNERGRAT 馬特洪峰",
+        dateMonth: "Mar 29", dateWk: "Monday",
+        mapBox: "390 155 165 92", activePin: "zermatt", fromPin: "zermatt", transitIcon: "🚞",
+        items: [
+          { t: "08:00", tc: "", title: "👩‍🍳 媽媽做愛心早餐", dur: "看山頂即時影像挑晴天出發", note: "" },
+          { t: "09:15", tc: "amber", title: "Zermatt GGB ➔ Gornergrat 齒軌", dur: "33min 上山 (半價卡68 CHF)", note: "必坐「右側靠窗」！3,089m觀景台有電梯", linkTxt: "(即時Webcam)", linkUrl: "https://www.gornergrat.ch/en/stories/webcam-gornergrat" },
+          { t: "12:30", tc: "red", title: "利菲爾堡景觀餐廳 Riffelberg (山上)", dur: "下山2站出站1分鐘即達", note: "海拔2,582m陽光露台正對馬特洪峰吃午餐！" },
+          { t: "15:00", tc: "", title: "緩坡雪原拍照 & 搭齒軌下山", dur: "", note: "Rachel 可在安全平緩雪坡玩滑雪板" },
+          { t: "18:00", tc: "", title: "👨‍🍳 修煮豐盛晚餐 (麻油雞火鍋)", dur: "", note: "連住第2晚免收行李！" }
+        ],
+        adventure: {
+          title: "GORNERGRAT 登山實況連結",
+          links: [
+            { label: "山頂即時影像", url: "https://www.gornergrat.ch/en/stories/webcam-gornergrat" },
+            { label: "齒軌時刻票價", url: "https://www.gornergrat.ch/en/" },
+            { label: "策馬特天氣預報", url: "https://www.meteoswiss.admin.ch/" },
+            { label: "利菲爾堡餐廳", url: "https://www.google.com/maps/search/?api=1&query=Riffelhaus+1853+Zermatt" }
+          ]
+        },
+        spotPhotos: [
+          { shape: "rect", url: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Gornergratbahn_Matterhorn.jpg/640px-Gornergratbahn_Matterhorn.jpg", label: "百年齒軌火車", theme: "train" },
+          { shape: "rect", url: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Gornergletscher_2008.jpg/640px-Gornergletscher_2008.jpg", label: "3,089m 戈爾內冰河", theme: "alps" }
+        ],
+        hotel: {
+          name: "續住 Hotel Bahnhof Zermatt",
+          statusBadge: "⏳ 連住第2晚 (免搬行李)",
+          checkIn: "Gornergrat 登山站正對面", checkOut: "明早退房往因特拉肯",
+          priceNote: "NT$8,200 / 晚",
+          rating: "4.5 ★ (出門過馬路即搭登山車)",
+          gmaps: "https://www.google.com/maps/search/?api=1&query=Zermatt+Gornergratbahn",
+          bookUrl: "https://www.agoda.com/zh-tw/hotel-bahnhof/hotel/zermatt-ch.html",
+          amenities: { breakfast: false, lift: false, kitchen: true, laundry: true }
+        },
+        foods: [
+          {
+            name: "Buffet & Bar Riffelberg (山上)",
+            gmaps: "https://www.google.com/maps/search/?api=1&query=Riffelhaus+1853+Zermatt",
+            sub: "馬特洪峰第一排陽光露台",
+            big: "利菲爾堡高山景觀餐",
+            url: "",
+            theme: "alps"
+          },
+          {
+            name: "修主廚私房：黑麻油雞蔬菜鍋",
+            gmaps: "https://www.google.com/maps/search/?api=1&query=Coop+Supermarkt+Zermatt",
+            sub: "賞雪歸來全身暖烘烘",
+            big: "阿爾卑斯麻油雞火鍋",
+            url: "",
+            theme: "soup"
+          }
+        ]
+      },
+
+      // P.6 — DAY 4 (3/30)
+      {
+        page: 6, theme: "sage",
+        dayLine: "DAY 4", cityLine: "INTERLAKEN 因特拉肯",
+        dateMonth: "Mar 30", dateWk: "Tuesday",
+        mapBox: "388 145 165 95", activePin: "interlaken", fromPin: "zermatt", transitIcon: "🚆",
+        items: [
+          { t: "08:30", tc: "", title: "👩‍🍳 媽媽做早餐 & 退房", dur: "", note: "" },
+          { t: "10:00-\n12:30", tc: "amber", title: "策馬特 ➔ 因特拉肯 (Visp/Spiez轉)", dur: "2hr 30min (半價卡48 CHF)", note: "Spiez 後坐左側靠窗貼著圖恩湖行駛超美！" },
+          { t: "14:00", tc: "", title: "荷黑馬特綠地看飛行傘 & 小鎮晃晃", dur: "全平坦草坪遠眺少女峰", note: "" },
+          { t: "15:30", tc: "amber", title: "伊瑟爾特瓦爾德碼頭 Iseltwald", dur: "20min 搭103號公車直達", note: "《愛的迫降》玄彬彈琴翡翠湖畔木棧道", linkTxt: "(地圖位置)", linkUrl: "https://www.google.com/maps/search/?api=1&query=Iseltwald+Landing+Stage" },
+          { t: "18:30", tc: "red", title: "🎉 主廚累了・外面吃餐廳！", dur: "", note: "今晚修主廚放假不煮飯，全家吃大餐" }
+        ],
+        spotPhotos: [
+          { shape: "rect", url: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Iseltwald_-_Schloss_Seeburg.jpg/640px-Iseltwald_-_Schloss_Seeburg.jpg", label: "伊瑟爾特瓦爾德半島", theme: "lake" },
+          { shape: "rect", url: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Brienzersee_von_Iseltwald.jpg/640px-Brienzersee_von_Iseltwald.jpg", label: "蒂芬妮藍布里恩茨湖", theme: "lake" }
+        ],
+        hotel: {
+          name: "The Golf Apartments Interlaken",
+          statusBadge: "⏳ 已訂最後一間 (3/14前可取消)",
+          checkIn: "2027/03/30 (二)", checkOut: "2027/04/01 (四) 連住2晚",
+          priceNote: "2晚共 NT$37,000 (西站家庭公寓)",
+          rating: "4.6 ★ (近 Interlaken West 碼頭)",
+          gmaps: "https://www.google.com/maps/search/?api=1&query=Interlaken+West+Station",
+          bookUrl: "https://www.airbnb.com.tw/rooms/1084012778768642432",
+          amenities: { breakfast: false, lift: true, kitchen: true, laundry: false }
+        },
+        foods: [
+          {
+            name: "Hüsi Bierhaus Interlaken",
+            gmaps: "https://www.google.com/maps/search/?api=1&query=Husi+Bierhaus+Interlaken",
+            sub: "慢烤脆皮豬腳 & 鐵板薯餅",
+            big: "主廚放假外食首選",
+            url: "",
+            theme: "steak"
+          },
+          {
+            name: "Restaurant Taverne",
+            gmaps: "https://www.google.com/maps/search/?api=1&query=Restaurant+Taverne+Interlaken",
+            sub: "香煎高山鱒魚 & 沙朗牛排",
+            big: "百年庭園溫馨瑞士菜",
+            url: "",
+            theme: "food"
+          }
+        ]
+      },
+
+      // P.7 — DAY 5 (3/31)
+      {
+        page: 7, theme: "sage",
+        dayLine: "DAY 5", cityLine: "JUNGFRAUJOCH 少女峰",
+        dateMonth: "Mar 31", dateWk: "Wednesday",
+        mapBox: "392 148 160 90", activePin: "jungfrau", fromPin: "interlaken", transitIcon: "🚡",
+        items: [
+          { t: "07:30", tc: "", title: "👨‍🍳 修做元氣早餐", dur: "", note: "" },
+          { t: "08:30", tc: "amber", title: "因特拉肯 ➔ 格林德瓦 Terminal", dur: "36min 火車 (半價卡20 CHF)", note: "看天氣出發；孕期/長輩亦可在山城喝咖啡賞景" },
+          { t: "09:30", tc: "amber", title: "艾格快線 Eiger Express ➔ 少女峰", dur: "45min 纜車+齒軌 (往返120 CHF)", note: "比舊線快50分鐘！全線無障礙電梯", linkTxt: "(少女峰Webcam)", linkUrl: "https://www.jungfrau.ch/en-gb/live/webcams/" },
+          { t: "11:00-\n15:00", tc: "", title: "斯芬克斯觀景台 + 阿爾卑斯冰宮", dur: "3,454m 歐洲屋脊賞阿萊奇冰川", note: "冰宮地板略滑扶欄杆慢走；逛最高瑞士蓮巧克力" },
+          { t: "18:00", tc: "", title: "👨‍🍳 修煮豐盛晚餐 (瑞士草飼牛排)", dur: "", note: "Coop 沙朗牛排配番茄炒蛋慶功！" }
+        ],
+        adventure: {
+          title: "JUNGFRAU 少女峰實況專區",
+          links: [
+            { label: "少女峰即時影像", url: "https://www.jungfrau.ch/en-gb/live/webcams/" },
+            { label: "山頂天氣預報", url: "https://www.jungfrau.ch/en-gb/live/weather/" },
+            { label: "艾格快線介紹", url: "https://www.jungfrau.ch/en-gb/jungfraujoch-top-of-europe/" },
+            { label: "格林德瓦地圖", url: "https://www.google.com/maps/search/?api=1&query=Grindelwald+Terminal" }
+          ]
+        },
+        spotPhotos: [
+          { shape: "rect", url: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Sphinx_Observatory_Jungfraujoch.jpg/640px-Sphinx_Observatory_Jungfraujoch.jpg", label: "3,571m 斯芬克斯天文台", theme: "alps" },
+          { shape: "rect", url: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Aletschgletscher_mit_Konkordiaplatz.jpg/640px-Aletschgletscher_mit_Konkordiaplatz.jpg", label: "阿萊奇冰川 & 萬年冰宮", theme: "alps" }
+        ],
+        hotel: {
+          name: "續住 The Golf Apartments",
+          statusBadge: "⏳ 連住第2晚 (免搬行李)",
+          checkIn: "Interlaken West 西站區", checkOut: "明早走路去碼頭搭圖恩湖遊船",
+          priceNote: "2晚共 NT$37,000",
+          rating: "4.6 ★ (完整廚房設備)",
+          gmaps: "https://www.google.com/maps/search/?api=1&query=Interlaken+West+Station",
+          bookUrl: "https://www.airbnb.com.tw/rooms/1084012778768642432",
+          amenities: { breakfast: false, lift: true, kitchen: true, laundry: false }
+        },
+        foods: [
+          {
+            name: "修主廚慶功宴 × Coop 牛排",
+            gmaps: "https://www.google.com/maps/search/?api=1&query=Coop+Supermarkt+Interlaken+West",
+            sub: "每塊僅10 CHF 奶油乾煎超嫩",
+            big: "瑞士沙朗牛排＆番茄炒蛋",
+            url: "",
+            theme: "steak"
+          }
+        ]
+      },
+
+      // P.8 — DAY 6 (4/1)
+      {
+        page: 8, theme: "sage",
+        dayLine: "DAY 6", cityLine: "LAKE THUN & BASEL",
+        dateMonth: "Apr 01", dateWk: "Thursday",
+        mapBox: "385 115 168 95", activePin: "basel", fromPin: "interlaken", transitIcon: "⛴️",
+        items: [
+          { t: "08:30", tc: "", title: "👩‍🍳 媽媽做早餐 & 寄放行李", dur: "", note: "" },
+          { t: "09:40-\n12:00", tc: "amber", title: "圖恩湖遊船 Lake Thun Cruise", dur: "2hr 10min (半價卡42 CHF)", note: "船艙無障礙有熱咖啡，賞施皮茨＆奧伯霍芬水上古堡", linkTxt: "(遊船時刻)", linkUrl: "https://www.bls-schiff.ch/en" },
+          { t: "17:04-\n19:00", tc: "green", title: "因特拉肯 ➔ 巴塞爾 (選直達車+FA)", dur: "1hr 56min 免轉乘 (半價38 CHF)", note: "附 FA 兒童溜滑梯家庭車廂！(備案13:32-15:29轉1次)" },
+          { t: "19:05", tc: "red", title: "入住車站旁 Hotel Metropol Basel", dur: "2min walk 出站過馬路即達", note: "" },
+          { t: "19:30", tc: "", title: "瑞士風味餐廳告別晚宴", dur: "", note: "把剩餘瑞郎完美花光，明早搭 TGV 往巴黎" }
+        ],
+        spotPhotos: [
+          { shape: "rect", url: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Schloss_Oberhofen_Thunersee.jpg/640px-Schloss_Oberhofen_Thunersee.jpg", label: "圖恩湖水上童話古堡", theme: "lake" },
+          { shape: "rect", url: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Basel_-_M%C3%BCnster_und_Pfalz.jpg/640px-Basel_-_M%C3%BCnster_und_Pfalz.jpg", label: "巴塞爾萊茵河大教堂", theme: "town" }
+        ],
+        hotel: {
+          name: "Hotel Metropol Basel",
+          statusBadge: "✅ 已訂好・不可退 (含早餐)",
+          checkIn: "2027/04/01 (四)", checkOut: "2027/04/02 (五) 08:24高鐵",
+          priceNote: "雙人 NT$4,780｜三人 NT$6,433 (preferred)",
+          rating: "4.4 ★ (距離 Basel SBB 僅 150m)",
+          gmaps: "https://www.google.com/maps/search/?api=1&query=Hotel+Metropol+Basel",
+          bookUrl: "https://tw.hotels.com/ho171937/ba-sai-er-da-dou-hui-fan-dian-ba-sai-er-rui-shi/",
+          amenities: { breakfast: true, lift: true, kitchen: false, laundry: false }
+        },
+        foods: [
+          {
+            name: "Walliser Kanne Basel",
+            gmaps: "https://www.google.com/maps/search/?api=1&query=Walliser+Kanne+Basel",
+            sub: "瓦萊州現刮半融烤起司",
+            big: "傳統烤起司 Raclette",
+            url: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Raclette_20040817_150524.jpg/640px-Raclette_20040817_150524.jpg",
+            theme: "food"
+          }
+        ]
+      },
+
+      // P.9 — DAY 7 (4/2)
+      {
+        page: 9, theme: "slate",
+        dayLine: "DAY 7", cityLine: "PARIS 花都巴黎",
+        dateMonth: "Apr 02", dateWk: "Friday",
+        mapBox: "255 58 255 120", activePin: "paris", fromPin: "basel", transitIcon: "🚄",
+        items: [
+          { t: "08:24-\n11:38", tc: "red", title: "Basel SBB ➔ 巴黎里昂站 (TGV已買好)", dur: "3hr 14min 跨國高鐵 (390 CHF)", note: "飯店或車上吃早餐；抵巴黎叫車去旅館放行李免爬樓梯" },
+          { t: "14:00-\n18:00", tc: "", title: "塞納河畔 & 巴黎聖母院 City Walk", dur: "西堤島・聖路易島・瑪黑區", note: "參觀修復重開的聖母院，吃 Berthillon 水果冰淇淋", linkTxt: "(散步地圖)", linkUrl: "https://www.google.com/maps/dir/?api=1&origin=Notre-Dame+de+Paris&destination=Place+des+Vosges,Paris&travelmode=walking" },
+          { t: "18:30", tc: "", title: "巴黎百年 Bouillon 法式小酒館", dur: "", note: "挑高華麗廳堂吃油封鴨與焗烤洋蔥湯" },
+          { t: "21:00", tc: "amber", title: "夏樂宮看艾菲爾鐵塔整點鑽石點燈秀", dur: "整點閃爍 5 分鐘銀白星光！", note: "夏樂宮平台全平面，拍全家福視角最棒" }
+        ],
+        spotPhotos: [
+          { shape: "rect", url: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg/640px-Tour_Eiffel_Wikimedia_Commons.jpg", label: "艾菲爾鐵塔點燈秀", theme: "paris" },
+          { shape: "rect", url: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Notre-Dame_de_Paris_2013-07-24.jpg/640px-Notre-Dame_de_Paris_2013-07-24.jpg", label: "全新重開巴黎聖母院", theme: "church" }
+        ],
+        hotel: {
+          name: "ibis Paris Place d'Italie 13e (或候選)",
+          statusBadge: "🔍 巴黎連住3晚 (飯店首選CP高)",
+          checkIn: "2027/04/02 (五)", checkOut: "2027/04/05 (一) 連住3晚",
+          priceNote: "雙人 NT$4,227｜三人 NT$4,507–5,354",
+          rating: "4.2 ★ (地鐵6號線看鐵塔・治安佳)",
+          gmaps: "https://www.google.com/maps/search/?api=1&query=ibis+Paris+Place+d+Italie+13eme",
+          bookUrl: "https://all.accor.com/booking/zh/accor/hotel/1803",
+          amenities: { breakfast: true, lift: true, kitchen: false, laundry: false }
+        },
+        foods: [
+          {
+            name: "Bouillon République / Chartier",
+            gmaps: "https://www.google.com/maps/search/?api=1&query=Bouillon+Republique+Paris",
+            sub: "主菜僅 €12・可線上訂位",
+            big: "法式油封鴨腿＆洋蔥湯",
+            url: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Confit_de_canard_pommes_sarladaises.jpg/640px-Confit_de_canard_pommes_sarladaises.jpg",
+            theme: "food"
+          }
+        ]
+      },
+
+      // P.10 — DAY 8 (4/3)
+      {
+        page: 10, theme: "slate",
+        dayLine: "DAY 8", cityLine: "LOUVRE & TUILERIES",
+        dateMonth: "Apr 03", dateWk: "Saturday",
+        mapBox: "245 55 180 88", activePin: "paris", fromPin: "paris", transitIcon: "🎨",
+        items: [
+          { t: "09:30", tc: "red", title: "羅浮宮玻璃金字塔 (記得預約時段)", dur: "長輩幼童走圓柱透明電梯免排隊", note: "🇺🇸 美國隊：羅浮宮鎮館三寶 2hr 精華遊", linkTxt: "(官網預約)", linkUrl: "https://www.louvre.fr/en" },
+          { t: "10:00", tc: "", title: "🇹🇼 台灣隊：羅浮宮 or 奧賽 or 橘園", dur: "擇一優雅慢逛最不累", note: "橘園看360度莫內睡蓮；奧賽看火車站大鐘與梵谷" },
+          { t: "13:00-\n16:30", tc: "", title: "杜樂麗皇家花園 & 旋轉木馬", dur: "全平坦噴泉池推小帆船・綠椅休息", note: "花園對面里沃利街吃 Angelina 百年蒙布朗" },
+          { t: "18:30", tc: "", title: "秘製綠醬肋眼牛排配現炸薯條", dur: "", note: "連住巴黎第2晚免整理行李" }
+        ],
+        spotPhotos: [
+          { shape: "rect", url: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Louvre_Museum_Wikimedia_Commons.jpg/640px-Louvre_Museum_Wikimedia_Commons.jpg", label: "羅浮宮玻璃金字塔", theme: "paris" },
+          { shape: "rect", url: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Jardin_des_Tuileries_2012.jpg/640px-Jardin_des_Tuileries_2012.jpg", label: "杜樂麗皇家花園", theme: "park" }
+        ],
+        hotel: {
+          name: "Hôtel Londres et New York (候選2)",
+          statusBadge: "🔍 巴黎候選 (或續住 ibis / Airbnb)",
+          checkIn: "右岸聖拉扎爾站對面", checkOut: "近拉法葉百貨與歌劇院",
+          priceNote: "雙人 4,661｜三人 7,133｜四人 7,765",
+          rating: "4.3 ★ (另有巴士底瑪黑Airbnb 38,675)",
+          gmaps: "https://www.google.com/maps/search/?api=1&query=Hotel+Londres+et+New+York+Paris",
+          bookUrl: "https://www.secure-hotel-booking.com/d-edge/Londres-et-New-York/JI66/zh-CN/RoomSelection",
+          amenities: { breakfast: true, lift: true, kitchen: false, laundry: false }
+        },
+        foods: [
+          {
+            name: "Angelina Paris (Rivoli 總店)",
+            gmaps: "https://www.google.com/maps/search/?api=1&query=Angelina+226+Rue+de+Rivoli+Paris",
+            sub: "香奈兒最愛栗子蒙布朗＆熱可可",
+            big: "1903 百年宮廷甜點",
+            url: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Montblanc_aux_marrons.jpg/640px-Montblanc_aux_marrons.jpg",
+            theme: "sweet"
+          },
+          {
+            name: "Le Relais de l'Entrecôte",
+            gmaps: "https://www.google.com/maps/search/?api=1&query=Le+Relais+de+l+Entrecote+Paris",
+            sub: "兩輪現炸金黃細薯條超涮嘴",
+            big: "秘製香草醬肋眼牛排",
+            url: "",
+            theme: "steak"
+          }
+        ]
+      },
+
+      // P.11 — DAY 9 (4/4)
+      {
+        page: 11, theme: "slate",
+        dayLine: "DAY 9", cityLine: "DISNEYLAND & PARIS",
+        dateMonth: "Apr 04", dateWk: "Sunday",
+        mapBox: "245 55 180 88", activePin: "paris", fromPin: "paris", transitIcon: "🏰",
+        items: [
+          { t: "09:00-\n20:30", tc: "red", title: "🇺🇸 美國小隊：巴黎迪士尼樂園全日遊", dur: "40min 搭 RER A 直達樂園大門", note: "粉紅睡美人城堡、獅子王歌舞秀（入園可租兒童推車！）", linkTxt: "(迪士尼官網)", linkUrl: "https://www.disneylandparis.com/" },
+          { t: "10:00", tc: "", title: "🇹🇼 台灣小隊：蒙馬特聖心堂 & 畫家村", dur: "90sec 搭公營登山纜車免爬270階！", note: "山頂俯瞰巴黎全景、帖特廣場喝咖啡" },
+          { t: "14:00", tc: "", title: "🇹🇼 拉法葉玻璃穹頂 & 塞納河遊船", dur: "1hr 玻璃頂遊船附中文導覽", note: "爸媽坐船輕鬆賞亞歷山大三世金橋與鐵塔" },
+          { t: "19:30", tc: "", title: "兩隊珍重歡送晚餐 (明早分道啟程)", dur: "", note: "睡前分裝確認美國隊返美、台灣隊往波爾多行李" }
+        ],
+        spotPhotos: [
+          { shape: "rect", url: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Sleeping_Beauty_Castle_Disneyland_Paris.jpg/640px-Sleeping_Beauty_Castle_Disneyland_Paris.jpg", label: "迪士尼粉紅城堡", theme: "castle" },
+          { shape: "rect", url: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Le_sacre_coeur.jpg/640px-Le_sacre_coeur.jpg", label: "蒙馬特純白聖心堂", theme: "church" }
+        ],
+        hotel: {
+          name: "續住巴黎第 3 晚 (巴士底瑪黑 Airbnb 參考)",
+          statusBadge: "🏨 巴黎最後一晚 (明早分隊出發)",
+          checkIn: "舒適公寓 7人2衛 3晚 NT$38,675", checkOut: "2027/04/05 退房",
+          priceNote: "美國隊往CDG機場｜台灣隊往蒙帕納斯站",
+          rating: "4.5 ★ (點擊查看瑪黑區位置)",
+          gmaps: "https://www.google.com/maps/search/?api=1&query=Place+de+la+Bastille+Paris",
+          bookUrl: "https://www.airbnb.com.tw/rooms/27472353",
+          amenities: { breakfast: false, lift: true, kitchen: true, laundry: true }
+        },
+        foods: [
+          {
+            name: "Pedra Alta 葡式海鮮龍蝦餐",
+            gmaps: "https://www.google.com/maps/search/?api=1&query=Pedra+Alta+Bercy+Paris",
+            sub: "炭烤龍蝦拼盤＋濃鮮熱海鮮粥",
+            big: "澎湃團圓歡送海陸大餐",
+            url: "",
+            theme: "food"
+          },
+          {
+            name: "Breizh Café 布列塔尼薄餅",
+            gmaps: "https://www.google.com/maps/search/?api=1&query=Breizh+Cafe+Paris",
+            sub: "蕎麥鹹薄餅＆焦糖蘋果可麗餅",
+            big: "巴黎第一名法式可麗餅",
+            url: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Crepes_dsc07085.jpg/640px-Crepes_dsc07085.jpg",
+            theme: "sweet"
+          }
+        ]
+      },
+
+      // P.12 — DAY 10 (4/5) — Exact Sheet 4/5
+      {
+        page: 12, theme: "greige",
+        dayLine: "DAY 10", cityLine: "BORDEAUX 波爾多",
+        dateMonth: "Apr 05", dateWk: "Monday",
+        mapBox: "155 75 235 205", activePin: "bordeaux", fromPin: "paris", transitIcon: "🚄",
+        items: [
+          { t: "10:11-\n12:15", tc: "green", title: "台灣隊搭 TGV 往波爾多 (車票已買好)", dur: "2hr 04min 平穩高鐵 (148 CHF)", note: "✈️ 美國小隊前往 CDG 機場搭 13:55 班機平安返美！" },
+          { t: "12:30", tc: "", title: "搭無階梯電車 Tram C/D 飯店放行李", dur: "100% 低底盤輕軌免搬階梯", note: "大劇院旁悠閒享用午餐" },
+          { t: "15:00-\n18:00", tc: "", title: "波爾多大劇院 & 聖凱瑟琳步行街", dur: "離飯店走路僅 3 分鐘！全平坦石板路", note: "買剛出爐 Baillardran 可麗露配咖啡下午茶", linkTxt: "(步行路線)", linkUrl: "https://www.google.com/maps/dir/?api=1&origin=Quality+Hotel+Bordeaux+Centre&destination=Miroir+d+eau,Bordeaux&waypoints=Grand+Theatre+de+Bordeaux&travelmode=walking" },
+          { t: "18:30", tc: "amber", title: "水鏡廣場 Miroir d'eau 夕陽點燈倒影", dur: "世界最大反光水池・皮耶爾17拱橋", note: "河邊微涼帶薄外套；老城晚餐走5分回飯店" }
+        ],
+        spotPhotos: [
+          { shape: "rect", url: "https://www.thetrainline.com/content/vul/hero-images/city/bordeaux/1x.jpg", label: "水鏡廣場天空之鏡", theme: "lake" },
+          { shape: "rect", url: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Bordeaux_Grand_Th%C3%A9%C3%A2tre_R01.jpg/640px-Bordeaux_Grand_Th%C3%A9%C3%A2tre_R01.jpg", label: "波爾多大劇院12巨柱", theme: "town" },
+          { shape: "rect", url: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Bordeaux_Place_de_la_Bourse_de_nuit.jpg/640px-Bordeaux_Place_de_la_Bourse_de_nuit.jpg", label: "交易所宮殿夜景", theme: "paris" }
+        ],
+        hotel: {
+          name: "Quality Hotel Bordeaux Centre",
+          statusBadge: "✅ Choice點數已訂妥 (連住2晚)",
+          checkIn: "2027/04/05 (一)", checkOut: "2027/04/07 (三) 免收行李",
+          priceNote: "點數兌換 (折合雙人約 NT$2,500/晚)",
+          rating: "4.2 ★ (聖凱瑟琳街＆大劇院正中心)",
+          gmaps: "https://www.google.com/maps/search/?api=1&query=Quality+Hotel+Bordeaux+Centre",
+          bookUrl: "https://www.booking.com/hotel/fr/qualitybordeaux.zh-tw.html",
+          amenities: { breakfast: false, lift: true, kitchen: false, laundry: false }
+        },
+        foods: [
+          {
+            name: "Canelés Baillardran",
+            gmaps: "https://www.google.com/maps/search/?api=1&query=Baillardran+Grand+Theatre+Bordeaux",
+            sub: "香草蘭姆焦糖脆殼內軟糯",
+            big: "波爾多國寶甜點可麗露",
+            url: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Caneles_stemilion.jpg/640px-Caneles_stemilion.jpg",
+            theme: "sweet"
+          },
+          {
+            name: "La Brasserie Bordelaise",
+            gmaps: "https://www.google.com/maps/search/?api=1&query=La+Brasserie+Bordelaise+Bordeaux",
+            sub: "紅酒乾蔥醬牛排＆油封鴨",
+            big: "波爾多酒鄉經典料理",
+            url: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Bouteilles_Bordeaux.jpg/640px-Bouteilles_Bordeaux.jpg",
+            theme: "wine"
+          }
+        ]
+      },
+
+      // P.13 — DAY 11 (4/6) — Exact Sheet 4/6
+      {
+        page: 13, theme: "greige",
+        dayLine: "DAY 11", cityLine: "SAINT-ÉMILION 聖愛美濃",
+        dateMonth: "Apr 06", dateWk: "Tuesday",
+        mapBox: "165 210 155 90", activePin: "stemilion", fromPin: "bordeaux", transitIcon: "🍷",
+        items: [
+          { t: "09:05-\n11:30", tc: "", title: "TER 火車遊世界遺產「聖愛美濃古鎮」", dur: "35min 火車 (車站搭€8計程車上鎮頂)", note: "免爬石板坡！看千年地下巨石教堂與修道院迴廊" },
+          { t: "11:30-\n14:30", tc: "red", title: "列級酒莊地下酒窖導覽 & 庭院午餐", dur: "酒窖恆溫 13-15°C 記得披外套", note: "欣賞金鐘酒莊/歐頌酒莊葡萄園，品右岸醇厚紅酒" },
+          { t: "15:02-\n18:30", tc: "", title: "返回波爾多 ➔ 葡萄酒城 La Cité du Vin", dur: "電車 Tram B 直達・全館電梯無障礙", note: "附中文導覽機！直上8樓360度景觀台喝名酒看全景", linkTxt: "(葡萄酒城官網)", linkUrl: "https://www.laciteduvin.com/en" },
+          { t: "19:30", tc: "", title: "加隆河畔阿卡雄生蠔與熟海鮮大餐", dur: "", note: "不吃生食也有香煎魚排與蒜香烤大蝦！" }
+        ],
+        spotPhotos: [
+          { shape: "rect", url: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/1_Saint-%C3%89milion_aerial_pano_2016.jpg/640px-1_Saint-%C3%89milion_aerial_pano_2016.jpg", label: "聖愛美濃世界遺產古鎮", theme: "town" },
+          { shape: "rect", url: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Ch%C3%A2teau_Ang%C3%A9lus_J1_1992.jpg/640px-Ch%C3%A2teau_Ang%C3%A9lus_J1_1992.jpg", label: "傳奇名莊金鐘酒莊", theme: "castle" },
+          { shape: "rect", url: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/%C2%A9ANAKA-2024-HD-citeExt2.jpg/640px-%C2%A9ANAKA-2024-HD-citeExt2.jpg", label: "金色流線葡萄酒城", theme: "paris" }
+        ],
+        hotel: {
+          name: "續住 Quality Hotel Bordeaux Centre",
+          statusBadge: "✅ 連住第2晚 (免收行李)",
+          checkIn: "早上輕裝出門去酒莊", checkOut: "明早 09:20 搭火車往西班牙",
+          priceNote: "Choice 點數已訂妥",
+          rating: "4.2 ★ (市中心有電梯)",
+          gmaps: "https://www.google.com/maps/search/?api=1&query=Quality+Hotel+Bordeaux+Centre",
+          bookUrl: "https://www.booking.com/hotel/fr/qualitybordeaux.zh-tw.html",
+          amenities: { breakfast: false, lift: true, kitchen: false, laundry: false }
+        },
+        foods: [
+          {
+            name: "Le Petit Commerce / Bacalan",
+            gmaps: "https://www.google.com/maps/search/?api=1&query=Le+Petit+Commerce+Bordeaux",
+            sub: "阿卡雄鮮甜生蠔＆香煎海鱸魚",
+            big: "加隆河畔海鮮生蠔饗宴",
+            url: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Crassostrea_gigas_01.jpg/640px-Crassostrea_gigas_01.jpg",
+            theme: "food"
+          }
+        ]
+      },
+
+      // P.14 — DAY 12 (4/7) — Exact Sheet 4/7
+      {
+        page: 14, theme: "terracotta",
+        dayLine: "DAY 12", cityLine: "SAN SEBASTIÁN 聖塞巴斯提安",
+        dateMonth: "Apr 07", dateWk: "Wednesday",
+        mapBox: "115 240 175 110", activePin: "sanseb", fromPin: "bordeaux", transitIcon: "🚆",
+        items: [
+          { t: "09:20-\n11:47", tc: "green", title: "波爾多 ➔ 邊境昂代伊 Hendaye", dur: "2hr 27min 法國火車 (隨身帶護照)", note: "" },
+          { t: "12:03-\n12:40", tc: "", title: "出站1分鐘平步換 Euskotren 小火車", dur: "35min 直達聖塞巴斯提安市中心", note: "轉乘 100% 全平面無階梯超輕鬆！" },
+          { t: "14:00", tc: "", title: "入住放行李 & 漫步歐洲最美「貝殼灣」", dur: "1.5km 海濱大道全平面・面海長椅多", note: "" },
+          { t: "15:45", tc: "amber", title: "伊格爾多山 1912 百年木造登山纜車", dur: "3min 直達山頂免爬坡！看《風之梳》", note: "山頂咖啡廳俯瞰貝殼灣明信片全景", linkTxt: "(纜車位置)", linkUrl: "https://www.google.com/maps/search/?api=1&query=Funicular+Monte+Igueldo" },
+          { t: "18:30", tc: "", title: "老城區 Pintxos 美食 & 巴斯克蛋糕", dur: "18:30 提早入座有桌椅名店免站著擠", note: "" }
+        ],
+        spotPhotos: [
+          { shape: "rect", url: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/San_Sebastian_aerea.jpg/640px-San_Sebastian_aerea.jpg", label: "貝殼灣新月空拍全景", theme: "lake" },
+          { shape: "rect", url: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/San_Sebasti%C3%A1n_%28RPS_14-09-2014%29_Funicular_de_Igueldo.png/640px-San_Sebasti%C3%A1n_%28RPS_14-09-2014%29_Funicular_de_Igueldo.png", label: "1912百年木造纜車", theme: "train" }
+        ],
+        hotel: {
+          name: "Pensión Urkia **",
+          statusBadge: "✅ 已訂妥・不可取消",
+          checkIn: "2027/04/07 (三)", checkOut: "2027/04/08 (四) 開始租車自駕",
+          priceNote: "雙人房 €96 / 晚 (市中心黃金地段)",
+          rating: "4.6 ★ (走路3分到海灣・6分進老城)",
+          gmaps: "https://www.google.com/maps/search/?api=1&query=Pension+Urkia+San+Sebastian",
+          bookUrl: "https://booking.redforts.com/dPOF/",
+          amenities: { breakfast: false, lift: true, kitchen: false, laundry: false }
+        },
+        foods: [
+          {
+            name: "Bar Sport / Atari / Casa Urola",
+            gmaps: "https://www.google.com/maps/search/?api=1&query=Bar+Sport+San+Sebastian",
+            sub: "香煎鵝肝・烤章魚・鮮蝦牛肝菌",
+            big: "米其林密度最高 Pintxos",
+            url: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/TapasenBarcelona.JPG/640px-TapasenBarcelona.JPG",
+            theme: "food"
+          },
+          {
+            name: "La Viña (全球創始總店！)",
+            gmaps: "https://www.google.com/maps/search/?api=1&query=La+Vina+San+Sebastian",
+            sub: "1990發源於此・半熟濃郁流心",
+            big: "正宗巴斯克起司蛋糕",
+            url: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/01_Die_Mutter_aller_Kuchen_K%C3%A4sekuchen.jpg/640px-01_Die_Mutter_aller_Kuchen_K%C3%A4sekuchen.jpg",
+            theme: "sweet"
+          }
+        ]
+      },
+
+      // P.15 — DAY 13 (4/8) — Exact Sheet 4/8
+      {
+        page: 15, theme: "terracotta",
+        dayLine: "DAY 13", cityLine: "BILBAO & BURGOS",
+        dateMonth: "Apr 08", dateWk: "Thursday",
+        mapBox: "65 295 165 102", activePin: "burgos", fromPin: "sanseb", transitIcon: "🚗",
+        items: [
+          { t: "10:00", tc: "green", title: "早上租車出發 ➔ 沿海自駕往龍石島", dur: "1hr 30min (行李全放後車廂超輕鬆)", note: "" },
+          { t: "11:45-\n14:30", tc: "red", title: "龍石島海景午餐：Restaurante Eneperi", dur: "車直停餐廳車位！爸媽免爬241階陡梯", note: "露台直接俯瞰《權力的遊戲》海上石橋全景", linkTxt: "(餐廳地圖)", linkUrl: "https://www.google.com/maps/search/?api=1&query=Restaurante+Eneperi+Bakio" },
+          { t: "14:30-\n17:00", tc: "green", title: "畢爾包古根漢美術館 & 13m 鮮花 Puppy", dur: "45min 車程・地下停車場電梯直達廣場", note: "平坦河岸拍鈦金屬奇蹟建築與大蜘蛛雕塑" },
+          { t: "17:00-\n21:00", tc: "green", title: "開往布爾戈斯 (1h40m) & 大教堂夜景", dur: "高原夜晚8-10°C記得穿暖！", note: "晚餐吃柴窯烤羔羊，回公寓可用洗衣機洗衣服" }
+        ],
+        spotPhotos: [
+          { shape: "rect", url: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Gaztelugatxe_en_espagne.jpg/640px-Gaztelugatxe_en_espagne.jpg", label: "《權遊》海上龍石島", theme: "lake" },
+          { shape: "rect", url: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Puppy_de_Jeff_Koons_%282%29_--_2021_--_Bilbao%2C_Espa%C3%B1a.jpg/640px-Puppy_de_Jeff_Koons_%282%29_--_2021_--_Bilbao%2C_Espa%C3%B1a.jpg", label: "古根漢鮮花 Puppy", theme: "park" },
+          { shape: "rect", url: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/FP_Burgos_Cathedral_2026_-_West_Fa%C3%A7ade.jpg/640px-FP_Burgos_Cathedral_2026_-_West_Fa%C3%A7ade.jpg", label: "布爾戈斯世界遺產教堂", theme: "church" }
+        ],
+        hotel: {
+          name: "布爾戈斯老城 Airbnb 四人公寓",
+          statusBadge: "✅ 已訂妥 (4/3前可免費取消)",
+          checkIn: "2027/04/08 (四)", checkOut: "2027/04/09 (五)",
+          priceNote: "四人公寓 NT$3,300 / 晚 (超值！)",
+          rating: "4.8 ★ (近老城與大教堂・空間寬敞)",
+          gmaps: "https://www.google.com/maps/search/?api=1&query=Catedral+de+Burgos",
+          bookUrl: "https://www.airbnb.com.tw/rooms/32433335",
+          amenities: { breakfast: false, lift: true, kitchen: true, laundry: true }
+        },
+        foods: [
+          {
+            name: "Restaurante Eneperi (龍石島)",
+            gmaps: "https://www.google.com/maps/search/?api=1&query=Restaurante+Eneperi+Bakio",
+            sub: "懸崖露台看海吃巴斯克炭烤魚",
+            big: "龍石島無敵海景餐廳",
+            url: "",
+            theme: "lake"
+          },
+          {
+            name: "Casa Ojeda / Mesón del Cid",
+            gmaps: "https://www.google.com/maps/search/?api=1&query=Casa+Ojeda+Burgos",
+            sub: "入口即化無腥味＋大蒜麵包湯",
+            big: "卡斯提亞柴窯烤乳羊",
+            url: "",
+            theme: "steak"
+          }
+        ]
+      },
+
+      // P.16 — DAY 14 (4/9) — Exact Sheet 4/9
+      {
+        page: 16, theme: "terracotta",
+        dayLine: "DAY 14", cityLine: "SEGOVIA & MADRID",
+        dateMonth: "Apr 09", dateWk: "Friday",
+        mapBox: "48 355 165 118", activePin: "madrid", fromPin: "burgos", transitIcon: "🚗",
+        items: [
+          { t: "10:00-\n12:30", tc: "green", title: "南下塞哥維亞古羅馬水道橋", dur: "2hr 15min・停水道橋旁地下停車場", note: "電梯出來1分鐘即達28m高無水泥千年巨石拱門！" },
+          { t: "12:45", tc: "red", title: "水道橋下百年老店「瓷盤切脆皮烤乳豬」", dur: "皮脆肉嫩超適合長輩牙口", note: "" },
+          { t: "15:15-\n18:30", tc: "red", title: "馬德里王宮・主廣場・太陽門吉拿棒", dur: "必停 Parking Ópera 免低排放區罰款！", note: "王宮有電梯無障礙；去1894老店喝熱可可配吉拿棒", linkTxt: "(停車場導航)", linkUrl: "https://www.google.com/maps/search/?api=1&query=Parking+Plaza+de+Oriente+Madrid" },
+          { t: "19:15", tc: "green", title: "先回機場飯店下行李 ➔ 機場加油還車", dur: "5min 車程往返巴拉哈斯機場", note: "爸媽直接進房休息免拉行李去還車場！" }
+        ],
+        spotPhotos: [
+          { shape: "rect", url: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Aqueduct_of_Segovia_02.jpg/640px-Aqueduct_of_Segovia_02.jpg", label: "兩千年古羅馬水道橋", theme: "bridge" },
+          { shape: "rect", url: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Palacio_Real_de_Madrid_Julio_2016_%28cropped%29.jpg/640px-Palacio_Real_de_Madrid_Julio_2016_%28cropped%29.jpg", label: "西歐最大馬德里王宮", theme: "castle" },
+          { shape: "rect", url: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Plaza_Mayor_de_Madrid_06.jpg/640px-Plaza_Mayor_de_Madrid_06.jpg", label: "馬德里紅磚主廣場", theme: "town" }
+        ],
+        hotel: {
+          name: "ibis Madrid Aeropuerto Barajas",
+          statusBadge: "✅ 已訂妥・不可退",
+          checkIn: "2027/04/09 (五)", checkOut: "2027/04/10 (六) 11:05班機",
+          priceNote: "雙人房 NT$4,350 / 晚",
+          rating: "4.3 ★ (離馬德里機場僅 5 分鐘車程)",
+          gmaps: "https://www.google.com/maps/search/?api=1&query=ibis+Madrid+Aeropuerto+Barajas",
+          bookUrl: "https://tw.trip.com/hotels/",
+          amenities: { breakfast: false, lift: true, kitchen: false, laundry: false }
+        },
+        foods: [
+          {
+            name: "Mesón de Cándido (1786老店)",
+            gmaps: "https://www.google.com/maps/search/?api=1&query=Meson+de+Candido+Segovia",
+            sub: "水道橋正下方・瓷盤切乳豬儀式",
+            big: "塞哥維亞脆皮烤乳豬",
+            url: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Cochinillo_asado-Madrid.jpg/640px-Cochinillo_asado-Madrid.jpg",
+            theme: "steak"
+          },
+          {
+            name: "Chocolatería San Ginés (1894)",
+            gmaps: "https://www.google.com/maps/search/?api=1&query=Chocolateria+San+Gines+Madrid",
+            sub: "太陽門旁百年絲絨廳堂",
+            big: "濃醇熱巧克力沾吉拿棒",
+            url: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Chocolate_con_churros_de_lazo.jpg/640px-Chocolate_con_churros_de_lazo.jpg",
+            theme: "sweet"
+          }
+        ]
+      },
+
+      // P.17 — DAY 15 (4/10)
+      {
+        page: 17, theme: "terracotta",
+        dayLine: "DAY 15", cityLine: "MADRID ➔ TAIPEI 返台",
+        dateMonth: "Apr 10", dateWk: "Saturday",
+        mapBox: "50 385 160 95", activePin: "madrid", fromPin: "madrid", transitIcon: "✈️",
+        items: [
+          { t: "08:00", tc: "", title: "機場宜必思退房出發 (睡飽免趕早車)", dur: "5min 接駁車/計程車 (或平路走20分)", note: "9點前抵達馬德里機場即可" },
+          { t: "08:30", tc: "amber", title: "海關旁 DIVA 自動退稅機掃描條碼", dur: "法國+西班牙歐盟退稅一次辦妥！", note: "⚠️ 托運前先掃描退稅單亮綠燈，再掛行李過安檢" },
+          { t: "09:45", tc: "", title: "免稅店採買合法伴手禮 & 貴賓室休息", dur: "⚠️ 伊比利火腿肉製品嚴禁帶回台灣！", note: "推薦買特級初榨橄欖油、Turrón 杏仁糖、紅酒" },
+          { t: "11:05", tc: "red", title: "✈️ MAD ➔ TPE 滿載回憶平安返台！", dur: "圓滿結束 15 天瑞法西家族旅行", note: "穿寬鬆衣物與壓力襪，祝全家人平安順心！" }
+        ],
+        spotPhotos: [
+          { shape: "rect", url: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Madrid_Barajas_T4_interior.jpg/640px-Madrid_Barajas_T4_interior.jpg", label: "馬德里機場波浪穹頂", theme: "paris" },
+          { shape: "rect", url: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Turron_de_Alicante_y_Jijona.jpg/640px-Turron_de_Alicante_y_Jijona.jpg", label: "必買皇室杏仁糖 Turrón", theme: "sweet" }
+        ],
+        hotel: {
+          name: "SWEET HOME 平安返台",
+          statusBadge: "✈️ 11:05 馬德里起飛返台",
+          checkIn: "馬德里巴拉哈斯機場 MAD", checkOut: "桃園國際機場 TPE",
+          priceNote: "15天跨世代家族回憶無價 💝",
+          rating: "5.0 ★ (點擊開啟機場航廈地圖)",
+          gmaps: "https://www.google.com/maps/search/?api=1&query=Adolfo+Suarez+Madrid-Barajas+Airport",
+          bookUrl: "",
+          amenities: { breakfast: true, lift: true, kitchen: false, laundry: false }
+        },
+        foods: [
+          {
+            name: "Sala VIP Cibeles / Café & Té",
+            gmaps: "https://www.google.com/maps/search/?api=1&query=Sala+VIP+Madrid+Airport",
+            sub: "番茄橄欖油烤吐司＆西班牙拿鐵",
+            big: "登機前悠閒西班牙早餐",
+            url: "",
+            theme: "food"
+          }
+        ]
+      }
+    ];
+
+    // ==================== STATE & HELPERS ====================
+    let currentPage = 1; // 1..17
+
+    function makeFallbackArt(theme, label) {
+      const pals = {
+        alps: ["#355C7D", "#6C5B7B", "🏔️"],
+        lake: ["#1D6F8A", "#56B4D3", "⛴️"],
+        paris: ["#2C3E50", "#4CA1AF", "🗼"],
+        town: ["#6D597A", "#B56576", "🏛️"],
+        church: ["#4A4E69", "#9A8C98", "⛪"],
+        castle: ["#5E548E", "#9F86C0", "🏰"],
+        bridge: ["#2D6A4F", "#52B788", "🌉"],
+        train: ["#9B2226", "#CA6702", "🚞"],
+        wine: ["#641220", "#A71E34", "🍷"],
+        sweet: ["#8D5B4C", "#D4A373", "🍰"],
+        steak: ["#7F2B1E", "#C85A32", "🥩"],
+        soup: ["#9C4221", "#DD6B20", "🍲"],
+        food: ["#785A32", "#B5894C", "🍽️"],
+        park: ["#2B6CB0", "#48BB78", "🌿"],
+        lion: ["#52525B", "#A1A1AA", "🦁"]
+      };
+      const [c1, c2, emo] = pals[theme] || pals.alps;
+      const safe = String(label || "").replace(/[<>&"]/g, "").slice(0, 12);
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="400" height="320" viewBox="0 0 400 320">
+        <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="${c1}"/><stop offset="100%" stop-color="${c2}"/></linearGradient></defs>
+        <rect width="400" height="320" fill="url(#g)"/>
+        <circle cx="320" cy="70" r="36" fill="#fff" fill-opacity="0.18"/>
+        <path d="M0 245 L110 155 L205 225 L310 130 L400 210 L400 320 L0 320 Z" fill="#fff" fill-opacity="0.14"/>
+        <text x="200" y="145" text-anchor="middle" font-size="48">${emo}</text>
+        <text x="200" y="198" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="20" font-weight="bold">${safe}</text>
+      </svg>`;
+      return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
+    }
+
+    // Mini Country Flag-Map Silhouette SVGs (Swiss, French, Spanish)
+    function flagSilhouetteSvg(country, size = 44) {
+      if (country === "ch") {
+        return `<svg width="${size}" height="${size * 0.72}" viewBox="0 0 60 44" class="inline-block shrink-0 drop-shadow-sm">
+          <path d="M8,22 L16,10 L30,7 L45,10 L55,20 L50,33 L36,38 L22,36 L12,32 Z" fill="#E1251B"/>
+          <rect x="27" y="14" width="6" height="18" fill="#FFFFFF" rx="1"/>
+          <rect x="21" y="20" width="18" height="6" fill="#FFFFFF" rx="1"/>
+        </svg>`;
+      }
+      if (country === "fr") {
+        return `<svg width="${size}" height="${size * 0.92}" viewBox="0 0 54 50" class="inline-block shrink-0 drop-shadow-sm">
+          <defs><clipPath id="frClip"><path d="M18,6 L34,5 L47,16 L44,32 L36,45 L17,44 L8,29 L10,15 Z"/></clipPath></defs>
+          <g clip-path="url(#frClip)">
+            <rect x="0" y="0" width="19" height="50" fill="#1E40AF"/>
+            <rect x="19" y="0" width="16" height="50" fill="#FFFFFF"/>
+            <rect x="35" y="0" width="20" height="50" fill="#DC2626"/>
+          </g>
+          <path d="M18,6 L34,5 L47,16 L44,32 L36,45 L17,44 L8,29 L10,15 Z" fill="none" stroke="#31241E" stroke-width="0.6" stroke-opacity="0.25"/>
+        </svg>`;
+      }
+      // Spain
+      return `<svg width="${size}" height="${size * 0.8}" viewBox="0 0 60 48" class="inline-block shrink-0 drop-shadow-sm">
+        <defs><clipPath id="esClip"><path d="M8,10 L46,9 L55,18 L49,37 L24,43 L11,36 L6,22 Z"/></clipPath></defs>
+        <g clip-path="url(#esClip)">
+          <rect x="0" y="0" width="60" height="16" fill="#C81E1E"/>
+          <rect x="0" y="16" width="60" height="16" fill="#FACC15"/>
+          <rect x="0" y="32" width="60" height="16" fill="#C81E1E"/>
+        </g>
+      </svg>`;
+    }
+
+    // Illustrated Europe Map SVG (Used both for P.2 Full Map and P.3–17 Cropped Regional Strip!)
+    function buildEuropeMapSvg({ viewBox = "15 35 555 445", activeKey = null, fromKey = null, transitIcon = "", interactive = false }) {
+      const active = activeKey ? MAP_PINS[activeKey] : null;
+      const from = fromKey ? MAP_PINS[fromKey] : null;
+
+      const pinsHtml = Object.entries(MAP_PINS).map(([k, p]) => {
+        const isToday = k === activeKey;
+        const jumpDay =
+          k === "mxp" || k === "zrh" || k === "luzern" ? 3 :
+          k === "zermatt" ? 4 :
+          k === "interlaken" ? 6 :
+          k === "jungfrau" ? 7 :
+          k === "basel" ? 8 :
+          k === "paris" ? 9 :
+          k === "bordeaux" ? 12 :
+          k === "stemilion" ? 13 :
+          k === "sanseb" ? 14 :
+          k === "bilbao" || k === "burgos" ? 15 :
+          k === "segovia" ? 16 : 16;
+
+        const w = p.label.length * 11 + 14;
+        // Offset pill slightly to avoid pin overlap on tight Swiss cluster
+        const offY = (k === "basel" || k === "zrh" || k === "stemilion") ? -19 : 14;
+        const offX = (k === "interlaken") ? -24 : (k === "jungfrau" ? 26 : 0);
+
+        return `
+          <g class="${interactive ? "cursor-pointer" : ""}" ${interactive ? `onclick="goToPage(${jumpDay})"` : ""}>
+            ${isToday ? `
+              <!-- Hand-drawn white chalk concentric circles + yellow highlighter -->
+              <ellipse cx="${p.x}" cy="${p.y + 4}" rx="34" ry="25" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-dasharray="95 6" transform="rotate(-7 ${p.x} ${p.y})" />
+              <ellipse cx="${p.x + 1}" cy="${p.y + 3}" rx="39" ry="29" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-opacity="0.85" transform="rotate(6 ${p.x} ${p.y})" />
+              <rect x="${p.x + offX - w / 2 - 3}" y="${p.y + offY + 2}" width="${w + 6}" height="10" rx="4" fill="#FACC15" fill-opacity="0.82" />
+            ` : ""}
+            <circle cx="${p.x}" cy="${p.y}" r="${isToday ? 5.2 : 4.2}" fill="#EF3327" stroke="#FFFFFF" stroke-width="1.2" />
+            <rect x="${p.x + offX - w / 2}" y="${p.y + offY - 8}" width="${w}" height="16" rx="8" fill="#FFFFFF" stroke="#222222" stroke-width="0.9" />
+            <text x="${p.x + offX}" y="${p.y + offY + 3.5}" text-anchor="middle" fill="#1E1E1E" font-size="9.5" font-weight="700">${p.label}</text>
+          </g>
+        `;
+      }).join("");
+
+      // Transit dashed arrow on Daily Map
+      let transitSvg = "";
+      if (active && from && activeKey !== fromKey) {
+        const mx = (from.x + active.x) / 2;
+        const my = (from.y + active.y) / 2 - 14;
+        transitSvg = `
+          <path d="M${from.x},${from.y} Q${mx},${my} ${active.x},${active.y}" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-dasharray="5,4" class="anim-dash" />
+          <text x="${mx}" y="${my - 2}" text-anchor="middle" font-size="14">${transitIcon}</text>
+        `;
+      } else if (active && activeKey === fromKey && transitIcon) {
+        transitSvg = `<text x="${active.x + 28}" y="${active.y - 12}" font-size="15">${transitIcon}</text>`;
+      }
+
+      // Overview route highlights on Page 2
+      const overviewRoutes = !activeKey ? `
+        <path d="M518,228 L498,166 L482,215 L465,182 L462,142" fill="none" stroke="#D97706" stroke-width="2" stroke-dasharray="4,3"/>
+        <path d="M462,142 L308,88 L212,256" fill="none" stroke="#2563EB" stroke-width="2.2" stroke-dasharray="5,4"/>
+        <path d="M212,256 L174,318 L132,324 L118,368 L102,416 L118,452" fill="none" stroke="#C93B2B" stroke-width="2" stroke-dasharray="4,3"/>
+        <g transform="translate(365,98) rotate(-25)">
+          <rect x="-24" y="-7" width="48" height="13" rx="4" fill="#FDE047"/>
+          <text x="0" y="2.5" text-anchor="middle" font-size="8.5" font-weight="800" fill="#1C1917">TGV高鐵</text>
+        </g>
+      ` : "";
+
+      return `
+        <svg viewBox="${viewBox}" class="w-full h-full block bg-[#DCE7F3]">
+          <!-- Sea background (#DCE7F3) & Neighboring Germany/Italy subtle land -->
+          <path d="M415,20 L590,20 L590,290 L470,290 L445,215 Z" fill="#B6C6E6" stroke="#8FA2C7" stroke-width="1"/>
+          <!-- FRANCE Polygon (Soft Ivory-Blue #F5F7FA) -->
+          <path d="M265,38 L395,52 L465,138 L446,222 L392,285 L278,318 L176,315 L205,230 L165,135 L220,75 Z" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.2"/>
+          <!-- SWITZERLAND Polygon (Pastel Alpine Green #8EE085 like Canva P.2!) -->
+          <path d="M452,140 L525,138 L552,168 L536,208 L492,222 L442,212 L438,175 Z" fill="#8CE08A" stroke="#5CA85B" stroke-width="1.2"/>
+          <!-- SPAIN Polygon (Warm Pastel Periwinkle/Sand #EBE3D5) -->
+          <path d="M42,302 L176,315 L278,318 L255,435 L182,485 L52,480 L32,390 Z" fill="#EFE6D8" stroke="#B8AC99" stroke-width="1.2"/>
+
+          <!-- Mini Flag-Map Badges inside Countries -->
+          <g transform="translate(268,142) scale(0.65)">
+            <rect x="0" y="0" width="12" height="24" rx="2" fill="#1D4ED8"/>
+            <rect x="12" y="0" width="12" height="24" fill="#FFFFFF"/>
+            <rect x="24" y="0" width="12" height="24" rx="2" fill="#DC2626"/>
+          </g>
+          <g transform="translate(522,168) scale(0.62)">
+            <circle cx="14" cy="14" r="13" fill="#E1251B"/>
+            <rect x="11.5" y="6" width="5" height="16" fill="#FFF"/>
+            <rect x="6" y="11.5" width="16" height="5" fill="#FFF"/>
+          </g>
+          <g transform="translate(182,388) scale(0.68)">
+            <rect x="0" y="0" width="34" height="7" fill="#C81E1E"/>
+            <rect x="0" y="7" width="34" height="10" fill="#FACC15"/>
+            <rect x="0" y="17" width="34" height="7" fill="#C81E1E"/>
+          </g>
+
+          ${overviewRoutes}
+          ${transitSvg}
+          ${pinsHtml}
+        </svg>
+      `;
+    }
+
+    // Simulated Interactive Google Maps Hotel Card (matches Canva embedded Google Maps box + opens real Google Maps!)
+    function renderHotelGmapsWidget(h) {
+      const qMatch = (h.gmaps || "").split("query=")[1] || encodeURIComponent(h.name);
+      const embedUrl = `https://maps.google.com/maps?q=${qMatch}&hl=zh-TW&z=15&ie=UTF8&iwloc=&output=embed`;
+      return `
+        <div class="bg-[#E8EAED] rounded-md overflow-hidden border border-black/10 relative">
+          <iframe
+            src="${embedUrl}"
+            title="${h.name}"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            class="w-full h-[138px] border-0 block"
+          ></iframe>
+          <div class="bg-white px-2 py-1 flex items-center justify-between text-[10px] border-t border-black/5">
+            <span class="font-bold text-[#E37400] truncate">${h.rating}</span>
+            <a href="${h.gmaps}" target="_blank" rel="noopener" class="shrink-0 font-extrabold text-[#1A73E8] hover:underline">
+              看評價＆街景 ↗
+            </a>
+          </div>
+        </div>
+      `;
+    }
+
+    // ==================== PAGE RENDERERS ====================
+    function renderCoverPage() {
+      const heroUrl = "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Matterhorn_from_Domh%C3%BCtte_-_2.jpg/960px-Matterhorn_from_Domh%C3%BCtte_-_2.jpg";
+      const heroFallback = makeFallbackArt("alps", "2027 瑞法西家族旅行");
+
+      return `
+        <div class="page-enter px-7 py-7 flex flex-col justify-between min-h-[810px]" style="background:#F6F4F3;color:#31241E">
+          <!-- Top Lotus Emblem + Subtitle -->
+          <div class="text-center pt-1">
+            <svg width="36" height="24" viewBox="0 0 36 24" class="mx-auto mb-1" fill="none" stroke="#8C7A6B" stroke-width="1.5">
+              <path d="M18,3 C21,9 21,16 18,21 C15,16 15,9 18,3 Z"/>
+              <path d="M18,21 C12,18 9,12 11,6 C15,9 17,14 18,21 Z"/>
+              <path d="M18,21 C24,18 27,12 25,6 C21,9 19,14 18,21 Z"/>
+              <path d="M18,21 C9,20 4,15 5,10 C10,12 14,16 18,21 Z"/>
+              <path d="M18,21 C27,20 32,15 31,10 C26,12 22,16 18,21 Z"/>
+            </svg>
+            <div class="text-[10px] font-bold tracking-[0.22em] text-[#5C4F47]">2027 FAMILY TRIP HANDBOOK</div>
+          </div>
+
+          <!-- Center 3-Line Chunky Title + Country Flag Silhouettes -->
+          <div class="relative py-3 text-center">
+            <div class="flex items-center justify-center gap-1">
+              <div class="-mt-4 -mr-1 transform -rotate-6">${flagSilhouetteSvg("ch", 54)}</div>
+              <div class="display-title text-[28px] sm:text-[32px] text-[#31241E]">SWITZERLAND</div>
+            </div>
+            <div class="flex items-center justify-center gap-3 my-1">
+              <div class="transform rotate-3">${flagSilhouetteSvg("fr", 44)}</div>
+              <div class="display-title text-[25px] sm:text-[28px] text-[#31241E]">FRANCE &</div>
+            </div>
+            <div class="flex items-center justify-center gap-2">
+              <div class="display-title text-[28px] sm:text-[32px] text-[#31241E]">SPAIN</div>
+              <div class="-mb-2 transform rotate-6">${flagSilhouetteSvg("es", 54)}</div>
+            </div>
+          </div>
+
+          <!-- Hairline 1 + Hero Square Scenic Photo + Hollow Text + Hairline 2 -->
+          <div class="space-y-3.5">
+            <div class="h-[1px] w-full bg-[#31241E]/65"></div>
+            <div class="relative aspect-[4/3.6] w-full overflow-hidden bg-[#D1C8C1]">
+              <img src="${heroUrl}" onerror="this.onerror=null;this.src='${heroFallback}'" alt="Family Trip Cover" class="w-full h-full object-cover block" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/35 via-transparent to-transparent"></div>
+              <div class="absolute bottom-3.5 left-4 hollow-stroke text-[29px] sm:text-[33px] select-none">
+                <div>15 days</div>
+                <div>FAMILY</div>
+                <div>TRIP</div>
+              </div>
+              <div class="absolute bottom-3.5 right-3.5 bg-white/85 backdrop-blur px-2.5 py-1 rounded-full text-[10px] font-extrabold text-[#31241E]">
+                🇹🇼 台灣隊 × 🇺🇸 美國隊
+              </div>
+            </div>
+            <div class="h-[1px] w-full bg-[#31241E]/65"></div>
+          </div>
+
+          <!-- Bottom Capsule CTA Pill -->
+          <div class="pt-2 pb-1 text-center">
+            <button onclick="goToPage(2)" class="w-4/5 py-2.5 rounded-full bg-[#D1C8C1] hover:bg-[#bfb4ac] text-white font-extrabold text-xs tracking-wider shadow-sm transition">
+              2027.03.27 – 04.10 ・ 點擊翻開行程目錄 ➔
+            </button>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderMasterMapPage() {
+      return `
+        <div class="page-enter px-6 py-6 flex flex-col justify-between min-h-[810px]" style="background:#F6F4F3;color:#31241E">
+          <!-- Top Header -->
+          <div class="text-center space-y-1">
+            <div class="italic font-light text-sm sm:text-base tracking-wide text-[#4A3E37]">
+              Switzerland & France<br/>& Spain
+            </div>
+            <div class="display-title text-3xl sm:text-4xl text-[#31241E] pt-0.5">MAP</div>
+            <div class="h-[1px] w-full bg-[#31241E]/60 mt-2"></div>
+          </div>
+
+          <!-- Central Clickable Illustrated Europe Map -->
+          <div class="my-2.5 border border-black/10 bg-white overflow-hidden aspect-[4/3.5]">
+            ${buildEuropeMapSvg({ interactive: true })}
+          </div>
+
+          <div class="h-[1px] w-full bg-[#31241E]/60 mb-2"></div>
+
+          <!-- Country-Bracket Day Index (Clickable to jump to any page!) -->
+          <div class="relative text-[11.5px] sm:text-xs space-y-2.5 pl-1">
+            <!-- SWITZERLAND Group -->
+            <div class="flex items-stretch gap-2.5">
+              <div class="w-11 flex items-center justify-center">${flagSilhouetteSvg("ch", 38)}</div>
+              <div class="flex flex-col items-center py-1">
+                <span class="w-1.5 h-1.5 rounded-full border border-[#31241E]"></span>
+                <span class="w-[1px] flex-1 bg-[#31241E]/70"></span>
+                <span class="w-1.5 h-1.5 rounded-full border border-[#31241E]"></span>
+              </div>
+              <div class="space-y-0.5 flex-1">
+                <button onclick="goToPage(3)" class="block text-left hover:underline"><b>Day 1</b> (3/27)：琉森 Luzern（雙隊會合）</button>
+                <button onclick="goToPage(4)" class="block text-left hover:underline"><b>Day 2–3</b> (3/28-29)：策馬特 Zermatt & Gornergrat</button>
+                <button onclick="goToPage(6)" class="block text-left hover:underline"><b>Day 4–5</b> (3/30-31)：因特拉肯 & 少女峰 Jungfrau</button>
+                <button onclick="goToPage(8)" class="block text-left hover:underline"><b>Day 6</b> (4/1)：圖恩湖遊船 & 巴塞爾 Basel</button>
+              </div>
+            </div>
+
+            <!-- FRANCE Group -->
+            <div class="flex items-stretch gap-2.5">
+              <div class="w-11 flex items-center justify-center">${flagSilhouetteSvg("fr", 34)}</div>
+              <div class="flex flex-col items-center py-1">
+                <span class="w-1.5 h-1.5 rounded-full border border-[#31241E]"></span>
+                <span class="w-[1px] flex-1 bg-[#31241E]/70"></span>
+                <span class="w-1.5 h-1.5 rounded-full border border-[#31241E]"></span>
+              </div>
+              <div class="space-y-0.5 flex-1">
+                <button onclick="goToPage(9)" class="block text-left hover:underline"><b>Day 7–9</b> (4/2-4)：巴黎 Paris（羅浮宮/迪士尼）</button>
+                <button onclick="goToPage(12)" class="block text-left hover:underline"><b>Day 10–11</b> (4/5-6)：波爾多 Bordeaux & 聖愛美濃</button>
+              </div>
+            </div>
+
+            <!-- SPAIN Group -->
+            <div class="flex items-stretch gap-2.5">
+              <div class="w-11 flex items-center justify-center">${flagSilhouetteSvg("es", 38)}</div>
+              <div class="flex flex-col items-center py-1">
+                <span class="w-1.5 h-1.5 rounded-full border border-[#31241E]"></span>
+                <span class="w-[1px] flex-1 bg-[#31241E]/70"></span>
+                <span class="w-1.5 h-1.5 rounded-full border border-[#31241E]"></span>
+              </div>
+              <div class="space-y-0.5 flex-1 pr-24">
+                <button onclick="goToPage(14)" class="block text-left hover:underline"><b>Day 12</b> (4/7)：聖塞巴斯提安貝殼灣</button>
+                <button onclick="goToPage(15)" class="block text-left hover:underline"><b>Day 13</b> (4/8)：龍石島・畢爾包・布爾戈斯</button>
+                <button onclick="goToPage(16)" class="block text-left hover:underline"><b>Day 14–15</b> (4/9-10)：塞哥維亞・馬德里返台</button>
+              </div>
+            </div>
+
+            <!-- Bottom-Right Color Legend (Exact Canva P.2 Style!) -->
+            <div class="sm:absolute sm:bottom-0 sm:right-0 pt-1 text-[10px] font-extrabold leading-snug text-right">
+              <div class="text-[#C93B2B]">-紅色：已預約 / 必注意時段</div>
+              <div class="text-[#16A34A]">-綠色：已購高鐵票 / 自駕路段</div>
+              <div class="text-[#D9822B]">-黃色：使用瑞士半價卡 HALF-FARE</div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderDailyPage(d) {
+      const th = THEMES[d.theme];
+      const timeColor = (tc) =>
+        tc === "red" ? "#C93B2B" : tc === "green" ? "#15803D" : tc === "amber" ? "#D97706" : "#1A1A1A";
+
+      // Amenity checkbox helper
+      const chk = (on, lbl) => `
+        <div class="flex items-center gap-1.5 text-[11px] font-extrabold text-white leading-tight">
+          <span class="w-3.5 h-3.5 rounded-[3px] bg-white inline-flex items-center justify-center text-[11px] font-black" style="color:#C93B2B">
+            ${on ? "✔" : ""}
+          </span>
+          <span>${lbl}</span>
+        </div>
+      `;
+
+      // Sightseeing photos inside bottom of left Schedule white card
+      const spotHtml = d.spotPhotos.some((p) => p.shape === "circle")
+        ? `<div class="pt-2 flex items-center justify-around gap-2">
+            ${d.spotPhotos.map((p) => {
+              const fb = makeFallbackArt(p.theme, p.label);
+              return `
+                <div class="text-center cursor-pointer" onclick="openLb('${p.url || fb}','${fb}','${p.label}')">
+                  <div class="w-24 h-24 rounded-full overflow-hidden border-[5px] border-[#D1C8C1] mx-auto shadow-sm">
+                    <img src="${p.url || fb}" onerror="this.onerror=null;this.src='${fb}'" alt="${p.label}" class="w-full h-full object-cover"/>
+                  </div>
+                  <div class="text-[10.5px] font-bold text-[#7A6E65] mt-1">${p.label}</div>
+                </div>
+              `;
+            }).join("")}
+          </div>`
+        : `<div class="pt-2 space-y-2">
+            ${d.spotPhotos.map((p, idx) => {
+              const fb = makeFallbackArt(p.theme, p.label);
+              const rowDir = idx % 2 === 1 ? "flex-row-reverse" : "flex-row";
+              return `
+                <div class="flex ${rowDir} items-center gap-2 cursor-pointer group" onclick="openLb('${p.url || fb}','${fb}','${p.label}')">
+                  <div class="w-[65%] aspect-[16/10] overflow-hidden rounded-sm bg-[#E5E0DA] shrink-0">
+                    <img src="${p.url || fb}" onerror="this.onerror=null;this.src='${fb}'" alt="${p.label}" class="w-full h-full object-cover group-hover:scale-105 transition"/>
+                  </div>
+                  <div class="flex-1 text-[11px] font-extrabold text-[#7A6E65] text-center leading-snug px-0.5">${p.label}</div>
+                </div>
+              `;
+            }).join("")}
+          </div>`;
+
+      // Zig-zag Overlapping Circular-Photo Food Cards (Exact Canva Right-Bottom Module!)
+      const foodsHtml = d.foods.map((f, idx) => {
+        const fb = makeFallbackArt(f.theme, f.big);
+        const imgLeft = idx % 2 === 0;
+        const cardTxtMain = th.foodCardDark ? "#FFFFFF" : "#7A6E65";
+        const cardTxtSub = th.foodCardDark ? "#F3ECE6" : "#8A7F76";
+
+        return `
+          <div class="space-y-1">
+            <div class="text-center">
+              <a href="${f.gmaps}" target="_blank" rel="noopener" class="italic font-extrabold underline text-xs hover:opacity-80" style="color:${th.linkTxt}">
+                ${f.name} ↗
+              </a>
+            </div>
+            <div class="rounded-sm p-2.5 flex ${imgLeft ? "flex-row" : "flex-row-reverse"} items-center gap-2.5 relative" style="background:${th.foodCard}">
+              <div class="w-[74px] h-[74px] rounded-full overflow-hidden border-[4px] border-white shadow-md shrink-0 -my-1 cursor-pointer" onclick="openLb('${f.url || fb}','${fb}','${f.name}')">
+                <img src="${f.url || fb}" onerror="this.onerror=null;this.src='${fb}'" alt="${f.big}" class="w-full h-full object-cover"/>
+              </div>
+              <div class="flex-1 min-w-0 ${imgLeft ? "text-left" : "text-right"}">
+                <div class="text-[10px] font-bold leading-tight" style="color:${cardTxtSub}">${f.sub}</div>
+                <div class="text-[13px] font-black leading-snug mt-0.5" style="color:${cardTxtMain}">${f.big}</div>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      // Optional Mountain Adventure / Webcam Links Module (Like Page 10 Grindelwald!)
+      const advHtml = d.adventure ? `
+        <div class="pt-1 space-y-1.5">
+          <div class="w-full py-1 rounded-full text-center text-[11px] font-extrabold tracking-wider" style="background:${th.pillBg};color:${th.pillTxt}">
+            ADVENTURE & LIVE CAM
+          </div>
+          <div class="grid grid-cols-2 gap-1 text-center bg-white/75 rounded-md p-2">
+            ${d.adventure.links.map((lk) => `
+              <a href="${lk.url}" target="_blank" rel="noopener" class="text-[10.5px] font-extrabold underline text-[#15803D] hover:opacity-75">
+                ${lk.label} ↗
+              </a>
+            `).join("")}
+          </div>
+        </div>
+      ` : "";
+
+      return `
+        <div class="page-enter px-4 sm:px-5 py-4 space-y-2.5 min-h-[810px]" style="background:${th.bg}">
+          <!-- 1. Top 2-Line Chunky Title + Hairline -->
+          <header class="text-center space-y-0.5">
+            <div class="display-title text-xl sm:text-2xl" style="color:${th.titleSub}">${d.dayLine}</div>
+            <div class="display-title text-2xl sm:text-[26px]" style="color:${th.titleMain}">${d.cityLine}</div>
+            <div class="h-[1px] w-full mt-1.5 opacity-60" style="background:${th.line}"></div>
+          </header>
+
+          <!-- 2. Full-Width MAP Pill + Cropped Regional Map Strip -->
+          <div class="space-y-1.5">
+            <button onclick="goToPage(2)" title="點擊返回第 2 頁跨國全覽地圖" class="w-full py-1 rounded-full text-center text-[11px] font-extrabold tracking-[0.12em] hover:opacity-90 transition" style="background:${th.pillBg};color:${th.pillTxt}">
+              MAP <span class="font-normal opacity-75 text-[10px]">(點此回全覽)</span>
+            </button>
+            <div class="w-full h-[116px] sm:h-[132px] rounded-sm overflow-hidden border border-black/10 bg-white">
+              ${buildEuropeMapSvg({
+                viewBox: d.mapBox,
+                activeKey: d.activePin,
+                fromKey: d.fromPin,
+                transitIcon: d.transitIcon,
+                interactive: false
+              })}
+            </div>
+          </div>
+
+          <!-- 3. Signature 2-Column Bento Split: Left SCHEDULE | Right ACCOMODATION + FOOD -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 items-start pt-0.5">
+            <!-- LEFT COLUMN: SCHEDULE -->
+            <div class="space-y-1.5">
+              <div class="w-full py-1 rounded-full text-center text-[11px] font-extrabold tracking-[0.08em]" style="background:${th.pillBg};color:${th.pillTxt}">
+                SCHEDULE
+              </div>
+              <div class="text-center italic font-extrabold text-sm">
+                <span style="color:${th.dateMain}">${d.dateMonth}</span>
+                <span style="color:${th.dateWk}" class="ml-1">${d.dateWk}</span>
+              </div>
+
+              <!-- Crisp White Vertical Timeline Card -->
+              <div class="bg-white rounded-sm p-3 text-[#1A1A1A] space-y-2.5 shadow-sm">
+                <div class="relative pl-3.5 border-l-[1.8px] border-[#9E8F85] space-y-3">
+                  ${d.items.map((it) => `
+                    <div class="relative grid grid-cols-[48px_1fr] gap-1.5 text-[11.5px] leading-snug">
+                      <span class="absolute -left-[18.5px] top-1 w-2 h-2 rounded-full bg-[#9E8F85]"></span>
+                      <div class="font-extrabold whitespace-pre-line text-[11px]" style="color:${timeColor(it.tc)}">${it.t}</div>
+                      <div class="space-y-0.5">
+                        <div class="font-extrabold text-[#1A1A1A]" style="color:${it.tc === "green" ? "#15803D" : "#1A1A1A"}">
+                          ${it.title}
+                          ${it.linkUrl ? `<a href="${it.linkUrl}" target="_blank" rel="noopener" class="underline text-[#7A6E65] font-bold ml-0.5">${it.linkTxt}</a>` : ""}
+                        </div>
+                        ${it.dur ? `<div class="flex items-center gap-1 text-[10.5px] font-bold text-[#3D3834]"><span>🕒</span><span>${it.dur}</span></div>` : ""}
+                        ${it.note ? `<div class="text-[10.5px] text-[#7A746E]">• ${it.note}</div>` : ""}
+                      </div>
+                    </div>
+                  `).join("")}
+                </div>
+
+                <!-- Sightseeing Photos inside bottom of Schedule Card -->
+                ${spotHtml}
+              </div>
+            </div>
+
+            <!-- RIGHT COLUMN: ACCOMODATION + FOOD (+ ADVENTURE) -->
+            <div class="space-y-2.5">
+              <!-- ACCOMODATION MODULE -->
+              <div class="space-y-1.5">
+                <div class="w-full py-1 rounded-full text-center text-[11px] font-extrabold tracking-[0.08em]" style="background:${th.pillBg};color:${th.pillTxt}">
+                  ACCOMODATION
+                </div>
+                <div class="text-center">
+                  <a href="${d.hotel.bookUrl || d.hotel.gmaps}" target="_blank" rel="noopener" class="italic font-extrabold underline text-xs hover:opacity-80" style="color:${th.linkTxt}">
+                    ${d.hotel.name} ↗
+                  </a>
+                </div>
+
+                <div class="rounded-sm p-2.5 space-y-2 shadow-sm" style="background:${th.hotelCard}">
+                  <!-- Booking.com Style Mini Confirmation Header -->
+                  <div class="bg-white rounded p-2 shadow-sm text-[#1E293B] space-y-1">
+                    <div class="flex items-center justify-between gap-1">
+                      <span class="font-extrabold text-[11px] text-[#003580] truncate">${d.hotel.name}</span>
+                      <span class="shrink-0 px-1.5 py-0.5 rounded bg-[#003580] text-white text-[9px] font-bold">Genius</span>
+                    </div>
+                    <div class="text-[9.5px] font-bold text-[#B45309]">${d.hotel.statusBadge}</div>
+                    <div class="grid grid-cols-2 gap-1 pt-0.5 border-t border-slate-100 text-[9.5px] text-slate-600">
+                      <div><span class="text-slate-400 block">入住</span><b>${d.hotel.checkIn}</b></div>
+                      <div><span class="text-slate-400 block">退房 / 備註</span><b>${d.hotel.checkOut}</b></div>
+                    </div>
+                    <div class="text-[10px] font-extrabold text-[#9F1239]">${d.hotel.priceNote}</div>
+                  </div>
+
+                  <!-- Google Maps Place Review Box -->
+                  ${renderHotelGmapsWidget(d.hotel)}
+
+                  <!-- 2x2 Amenity Checkboxes -->
+                  <div class="grid grid-cols-2 gap-y-1 gap-x-2 pt-0.5 px-1">
+                    ${chk(d.hotel.amenities.breakfast, "breakfast")}
+                    ${chk(d.hotel.amenities.lift, "lift (電梯)")}
+                    ${chk(d.hotel.amenities.kitchen, "kitchen (廚房)")}
+                    ${chk(d.hotel.amenities.laundry, "laundry (洗衣)")}
+                  </div>
+                </div>
+              </div>
+
+              ${advHtml}
+
+              <!-- FOOD MODULE -->
+              <div class="space-y-1.5">
+                <div class="w-full py-1 rounded-full text-center text-[11px] font-extrabold tracking-[0.08em]" style="background:${th.pillBg};color:${th.pillTxt}">
+                  FOOD
+                </div>
+                <div class="space-y-2.5">
+                  ${foodsHtml}
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // ==================== NAVIGATION & CONTROLS ====================
+    function getPageTitle(p) {
+      if (p === 1) return "P.1 封面｜SWITZERLAND, FRANCE & SPAIN";
+      if (p === 2) return "P.2 全覽路線地圖＆15天目錄";
+      const d = DAY_PAGES[p - 3];
+      return `P.${p}｜${d.dayLine} (${d.dateMonth}) ${d.cityLine}`;
+    }
+
+    function renderCurrentPage() {
+      const stage = document.getElementById("handbookPage");
+      if (currentPage === 1) {
+        stage.innerHTML = renderCoverPage();
+      } else if (currentPage === 2) {
+        stage.innerHTML = renderMasterMapPage();
+      } else {
+        stage.innerHTML = renderDailyPage(DAY_PAGES[currentPage - 3]);
+      }
+
+      document.getElementById("pageCounter").textContent = `${currentPage} / 17`;
+      document.getElementById("pageQuickLabel").textContent = getPageTitle(currentPage);
+      document.getElementById("pageJumpSelect").value = String(currentPage);
+
+      // Update 17-segment progress bar
+      const segBar = document.getElementById("segBar");
+      segBar.innerHTML = Array.from({ length: 17 }, (_, i) => {
+        const p = i + 1;
+        const active = p <= currentPage;
+        return `<button onclick="goToPage(${p})" title="${getPageTitle(p)}" class="h-1 rounded-full transition ${
+          p === currentPage ? "bg-amber-400" : active ? "bg-white/85" : "bg-white/20 hover:bg-white/40"
+        }"></button>`;
+      }).join("");
+    }
+
+    function goToPage(p) {
+      currentPage = Math.max(1, Math.min(17, p));
+      renderCurrentPage();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function stepPage(delta) {
+      goToPage(currentPage + delta);
+    }
+
+    function toggleWideMode() {
+      const on = document.body.classList.toggle("wide-mode");
+      document.getElementById("btnZoomMode").textContent = on ? "📱 切換 9:16 手冊比例" : "🔍 放大寬版閱讀";
+    }
+
+    function shareHandbook() {
+      const shareData = {
+        title: "2027 瑞・法・西 跨世代家庭旅遊手冊",
+        text: "🏔️🗼🍷 我們的 2027 瑞法西 15 天家庭旅遊互動手冊（含每日路線圖、住宿評價與美食推薦）：",
+        url: window.location.href
+      };
+      if (navigator.share) {
+        navigator.share(shareData).catch(() => {});
+      } else if (navigator.clipboard) {
+        navigator.clipboard.writeText(window.location.href).then(() => {
+          const btn = document.getElementById("btnShareLink");
+          const old = btn.textContent;
+          btn.textContent = "✅ 已複製網址！";
+          setTimeout(() => { btn.textContent = old; }, 2000);
+        });
+      }
+    }
+
+    function toggleAppendix() {
+      document.getElementById("appendixModal").classList.toggle("hidden");
+    }
+
+    function openLb(url, fb, title) {
+      const img = document.getElementById("lbPhoto");
+      img.onerror = function () { img.onerror = null; img.src = fb; };
+      img.src = url || fb;
+      document.getElementById("lbTitle").textContent = title;
+      document.getElementById("imgLightbox").classList.remove("hidden");
+    }
+
+    function closeLb() {
+      document.getElementById("imgLightbox").classList.add("hidden");
+    }
+
+    // Populate Jump Select & Keyboard / Touch Swipe Navigation
+    (function init() {
+      const sel = document.getElementById("pageJumpSelect");
+      sel.innerHTML = Array.from({ length: 17 }, (_, i) => {
+        const p = i + 1;
+        return `<option value="${p}">${getPageTitle(p)}</option>`;
+      }).join("");
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowRight") stepPage(1);
+        if (e.key === "ArrowLeft") stepPage(-1);
+        if (e.key === "Escape") {
+          closeLb();
+          document.getElementById("appendixModal").classList.add("hidden");
+        }
+      });
+
+      let touchStartX = null;
+      document.addEventListener("touchstart", (e) => {
+        if (e.touches.length === 1) touchStartX = e.touches[0].clientX;
+      }, { passive: true });
+      document.addEventListener("touchend", (e) => {
+        if (touchStartX === null) return;
+        const dx = e.changedTouches[0].clientX - touchStartX;
+        if (Math.abs(dx) > 60) stepPage(dx < 0 ? 1 : -1);
+        touchStartX = null;
+      }, { passive: true });
+
+      renderCurrentPage();
+    })();
+  </script>
+</body>
+</html>
